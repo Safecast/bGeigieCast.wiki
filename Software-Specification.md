@@ -25,7 +25,7 @@ TODO: Discuss and add more
 Use cases of the system
 
 ## Diagram
-TODO: upload on git..
+![use case diagram](https://github.com/Safecast/bGeigieNanokit-Xbee/blob/master/designs/diagrams/usecase.png)
 
 ## Descriptions 
 
@@ -35,10 +35,10 @@ TODO: upload on git..
 **Set esp mode**
 
 
-**Set esp\n mobile mode**
+**Set esp mobile mode**
 
 
-**Set esp\n stationary mode**
+**Set esp stationary mode**
 
 
 **Publish to API**
