@@ -16,9 +16,12 @@ TODO: Discuss and add more
 | Functional | (ConnectingLedColor) The color while connecting stationary mode is ORANGE | 
 | Functional | (StationaryLedColor) The color for stationary mode is GREEN | 
 | Functional | (ErrorLedColor) The color for various errors is RED | 
+| Functional | User can set configuration for the wifi and API without reflashing the hardware | 
 | Usability | bGeigieNano can be used as a stationary unit |
 | Reliability | If temporarily disconnected, the system should keep up to 15 (?) minutes worth of data in a buffer |
-| Supportability | System is compatible with the bGeigieNanoKit | 
+| Performance |  |
+| Supportability | The system is compatible with the bGeigieNanoKit | 
+| Supportability | The system is fully documented | 
 
 ## Future additions / requirements
 
@@ -33,10 +36,10 @@ Use cases of the system. Only those for the esp32 controller are described here.
 
 ## Descriptions 
 
-### Set wifi config
+### Set config
 
 * Pre-conditions: webserver is running
-* Post-conditions: New wifi configurations are saved on flash memory
+* Post-conditions: New configurations are saved on flash memory
 
 User connects (browser) to the system through the pre-defined ip address of the esp32. System displays login form. User uses the pre-defined username and password to authenticate. System displays form with configurations, pre-filled with current config. Fields are: SSID, password, API key. User updates the fields and submits the form. System saves the new configurations to the flash memory. System displays a success message to the user.  
 
@@ -54,7 +57,7 @@ User places the bGeigie in the stationary dock. User presses the button on the e
 * Pre-conditions: esp is in stationary mode
 * Post-conditions: esp is in mobile mode, final data is send to API, LED color is MobileLedColor
 
-User takes the bGeigie from the stationary dock. User pressed the button on the esp32. System sends the latest readings to the API. System disconnects the wifi. System sets the LED color to MobileLedColor.
+User takes the bGeigie from the stationary dock. User presses the button on the esp32. System sends the latest readings to the API. System disconnects the wifi. System sets the LED color to MobileLedColor.
 
 ### Publish to API
 
