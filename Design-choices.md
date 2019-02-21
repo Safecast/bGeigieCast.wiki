@@ -7,7 +7,7 @@ The main focus of this project is to make the existing bGeigieNano kit usable as
 ## Options
 The different options available
 
-| Criteria | Description |
+| Option | Description |
 | :--      | :--         |
 |  |  |
 
@@ -17,11 +17,17 @@ For the different options that are available, we can validate them on the follow
 
 | Criteria | Description |
 | :--      | :--         |
-|  |  |
+| Keep existing hardware | Will there be changes to the existing hardware? |
+| Expected changes in software | Where would the software changes take place? |
+| Expected changes in hardware | Where would the hard changes take place? |
+| Estimated cost of extension | How much would the user have to pay for (new hardware)? |
+| Intuitive usage | Can the user clearly see whats happening to the device |
+| No unexpected behavior | The user will at no point be surprised by unexpected behavior |
 
 ## Options x Criteria
 
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| Option \ Criteria | Criteria1 | Criteria2 | ... |
+| :--               | :--       | :--       | :-- |
+| Option1 |  |  |
+| Option2 |  |  |
 
