@@ -18,21 +18,25 @@ TODO: Discuss and add more
 | Functional | (ErrorLedColor) The color for various errors is RED | 
 | Functional | User can set configuration for the wifi and API without reflashing the hardware | 
 | Usability | bGeigieNano can be used as a stationary unit |
-| Reliability | If temporarily disconnected, the system should keep up to 15 (?) minutes worth of data in a buffer |
-| Performance |  |
-| Supportability | The system is compatible with the bGeigieNanoKit | 
-| Supportability | The system is fully documented | 
+| Usability | System is intuitive to use, 100% of current volunteers should be able to understand the system |
+| Reliability | If temporarily disconnected, the system should keep up to 15 (?) minutes worth of data |
+| Performance | Using the system should have the same impact on the battery life while in mobile mode as using the BLEBee extension |
+| Supportability | The system is compatible with the bGeigieNanoKit |
+| Supportability | The bGeigieNano device should not require any changes to the source code or hardware design |
+| Supportability | The source code is fully documented with comments in the code as well as design diagrams on the github wiki |
 
 ## Future additions / requirements
 
 | Type | Description |
 | :-- | :-- |
+| Functional | The system can upload un-uploaded logs to the API |
+| Functional |  |
 
 # Use cases
 Use cases of the system. Only those for the esp32 controller are described here. The diagram contains some use cases for the bGeigie controller as well, but are not included in this document. All use cases require the esp32 controller to be connected to the bGeigie, powered on and working correctly (no hardware faults).
 
 ## Diagram
-![use case diagram](https://github.com/Safecast/bGeigieNanokit-Xbee/blob/master/designs/diagrams/usecase.png)
+![use case diagram](https://github.com/Safecast/bGeigieNanokit-Xbee/blob/development/designs/diagrams/usecase.png)
 
 ## Descriptions 
 
@@ -59,6 +63,13 @@ User places the bGeigie in the stationary dock. User presses the button on the e
 
 User takes the bGeigie from the stationary dock. User presses the button on the esp32. System sends the latest readings to the API. System disconnects the wifi. System sets the LED color to MobileLedColor.
 
+### Report data
+
+* Pre-conditions: -
+* Post-conditions: -
+
+bGeigieNano controller reports new readings to the system. TODO
+
 ### Publish to API
 
 * Pre-conditions: esp is in stationary mode, 5 minutes have passed since the last send (or connect)
@@ -72,10 +83,3 @@ TODO
 * Post-conditions: 
 
 TODO
-
-### Process data
-
-* Pre-conditions: -
-* Post-conditions: -
-
-Data is received from the bGeigie sensor. TODO
