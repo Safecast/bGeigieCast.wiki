@@ -1,5 +1,10 @@
 On this page the software designs for the bGeigie ESP-XBee are described. 
 
+* [Summary](#Summary)
+* [Components](#Components)
+* [State machine](#State-machine)
+* [Data process](#Data-process)
+
 # Summary
 
 The bGeigie ESP-XBee is an extension for the bGeigieNano kit. With this module the bGeigieNano can be used as a stationary (fixed) sensor, as well as the mobile sensor which we are all used to. 
