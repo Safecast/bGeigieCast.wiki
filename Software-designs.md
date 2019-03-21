@@ -22,15 +22,87 @@ The controller is the core of the system. It will get the data from the bGeigieC
 
 | Interface | Description |
 | :--       | :--         |
-|
+| espMode   | Button to toggle the mode of the ESP-XBee | 
 
+#### Required interfaces
+
+| Interface (Component) | Reason |
+| :-- | :-- | 
+| dataReports (bGeigieController) | To retrieve measurements from the bGeigieController |
+| bluetoothControl (Bluetooth) | To send the readings over bluetooth |
+| APIControler (APIConnector) | To send the readings to the API |
+| serverControl (ConfigServer) | To setup the config server |
 
 ### ConfigServer
+
+Component that handles the configuration access point. Can start and stop the web server, uses the esp config component to store new settings.
+
+Configurations that can be set:
+* Access point name (SSID)
+* Access point password
+* WiFi name (SSID)
+* WiFi password
+* API key
+* Which API to use (development / production)
+
+#### Provided interfaces
+
+| Interface | Description |
+| :--       | :--         |
+| serverControl | Functions to start, stop and manage the web server | 
+| deviceConfig  | Web interface to set new configurations | 
+
+#### Required interfaces
+
+| Interface (Component) | Reason |
+| :-- | :-- | 
+| config | Set new configurations, use existing configurations for initializing and provide information on the web server |
+
 ### EspConfig
+
+Configuration component, offers some functions to store / retrieve configurations, or reset.
+
+#### Provided interfaces
+
+| Interface | Description |
+| :--       | :--         |
+| config | Functions to initialize, retrieve, store or reset data |
+
+#### Required interfaces
+
+This component does not require any other components.
+
 ### Bluetooth
+
+
+
+#### Provided interfaces
+
+| Interface | Description |
+| :--       | :--         |
+| liveData  | Bluetooth endpoint to connect e.g. the safecast drive app | 
+| bluetoothControl | Functions to initialize and publish readings |
+
+#### Required interfaces
+
+This component has no required interfaces
+
 ### ApiConnector
 
-## Interface descriptions
+
+
+#### Provided interfaces
+
+| Interface | Description |
+| :--       | :--         |
+| APIControl | Functions to start, stop and manage the API connector | 
+
+#### Required interfaces
+
+| Interface (Component) | Reason |
+| :-- | :-- | 
+| config | Get the WiFi SSID, WiFi password, API key and server endpoint information |
+| api | Interface provided by the safecast API, tt.safecast.org | 
 
 # State machine
 
