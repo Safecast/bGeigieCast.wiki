@@ -12,9 +12,25 @@ The ESP-XBee is seen as a sub-component of the whole bGeigieNano system. Hardwar
 
 ![component diagram](https://github.com/Safecast/bGeigieNanokit-Xbee/blob/development/designs/diagrams/components.png)
 
-Components: 
+## Components descriptions 
 
-Interfaces:
+### Controller 
+
+The controller is the core of the system. It will get the data from the bGeigieController and pass it on to the bluetooth and API connector.
+
+#### Provided interfaces
+
+| Interface | Description |
+| :--       | :--         |
+|
+
+
+### ConfigServer
+### EspConfig
+### Bluetooth
+### ApiConnector
+
+## Interface descriptions
 
 # State machine
 
