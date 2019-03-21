@@ -56,7 +56,7 @@ Configurations that can be set:
 
 | Interface (Component) | Reason |
 | :-- | :-- | 
-| config | Set new configurations, use existing configurations for initializing and provide information on the web server |
+| config (EspConfig) | Set new configurations, use existing configurations for initializing and provide information on the web server |
 
 ### EspConfig
 
@@ -74,7 +74,7 @@ This component does not require any other components.
 
 ### Bluetooth
 
-
+Component to control the bluetooth connection, send data over bluetooth. Contains all information about the bluetooth service, characteristics and descriptors.
 
 #### Provided interfaces
 
@@ -89,7 +89,7 @@ This component has no required interfaces
 
 ### ApiConnector
 
-
+The ApiConnector offers basic functions to manage the connection. It will keep track of readings that were not able to be send to the API (e.g. disconnected, api down). 
 
 #### Provided interfaces
 
@@ -101,8 +101,8 @@ This component has no required interfaces
 
 | Interface (Component) | Reason |
 | :-- | :-- | 
-| config | Get the WiFi SSID, WiFi password, API key and server endpoint information |
-| api | Interface provided by the safecast API, tt.safecast.org | 
+| config (EspConfig) | Get the WiFi SSID, WiFi password, API key and server endpoint information |
+| api (API) | Interface provided by the safecast API, tt.safecast.org | 
 
 # State machine
 
