@@ -12,10 +12,10 @@ TODO: Discuss and add more
 | Functional | User can switch from stationary mode to mobile mode |
 | Functional | System uploads reading to the API every 5 minutes |
 | Functional | The current mode / state is displayed to the user through a RGB LED | 
-| Functional | (MobileLedColor) The color for mobile mode is BLUE | 
-| Functional | (ConnectingLedColor) The color while connecting stationary mode is ORANGE | 
-| Functional | (StationaryLedColor) The color for stationary mode is GREEN | 
-| Functional | (ErrorLedColor) The color for various errors is RED | 
+| Functional | The color for mobile mode is MobileLedColor | 
+| Functional | The color while connecting stationary mode is ConnectingLedColor | 
+| Functional | The color for stationary mode is StationaryLedColor | 
+| Functional | The color for various errors is ErrorLedColor | 
 | Functional | User can set configuration for the wifi and API without reflashing the hardware | 
 | Usability | bGeigieNano can be used as a stationary unit |
 | Usability | System is intuitive to use, 100% of current volunteers should be able to understand the system |
@@ -65,21 +65,30 @@ User takes the bGeigie from the stationary dock. User presses the button on the 
 
 ### Report data
 
+* Pre-conditions: System is initialized
+* Post-conditions: Data has been reported
+
+bGeigieNano controller reports new readings to the system. System parses the reading string into values. System validates the reading data. System <<reports over bluetooth>>. System <<reports to API>> (if in staionary mode).
+
+### Report to API
+
+* Pre-conditions: esp is in stationary mode, esp is connected to WiFi, 5 minutes have passed since the last send (or connect)
+* Post-conditions: latest data has been send to the API, temporarily saved readings are send to the API
+
+TODO
+
+### Report over bluetooth
+
 * Pre-conditions: -
-* Post-conditions: -
-
-bGeigieNano controller reports new readings to the system. TODO
-
-### Publish to API
-
-* Pre-conditions: esp is in stationary mode, 5 minutes have passed since the last send (or connect)
-* Post-conditions: latest data has been send to the API, buffer is empty
+* Post-conditions: latest reading has been published over bluetooth
 
 TODO
 
-### Publish over bluetooth
+# LED colors
 
-* Pre-conditions: 
-* Post-conditions: 
-
-TODO
+| Name               | Color       | Description |
+| :-- | :-- | :-- |
+| MobileLedColor     | BLUE        | Device is in mobile mode (just sending over bluetooth) |
+| ConnectingLedColor | GREEN BLINK | Device is in stationary mode, testing the connections |
+| StationaryLedColor | GREEN       | Device is in stationary mode, connected |
+| ErrorLedColor      | RED BLINK   | Device is in stationary mode, unable to connect |
