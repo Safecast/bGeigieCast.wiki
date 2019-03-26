@@ -92,3 +92,14 @@ TODO
 | ConnectingLedColor | GREEN BLINK | Device is in stationary mode, testing the connections |
 | StationaryLedColor | GREEN       | Device is in stationary mode, connected |
 | ErrorLedColor      | RED BLINK   | Device is in stationary mode, unable to connect |
+
+# Mode button usage
+
+| When               | How       | Effect |
+| :-- | :-- | :-- |
+| Before startup     | Hold while pressing reset / switching        | Device is in download mode to update the firmware |
+| Just after startup          | Press button once         | Device will go to configuration mode and start the web server |
+| In config mode              | press button once         | Device will go to stationary mode |
+| In stationary mode          | press button once         | Device will go to mobile mode |
+| In mobile mode              | press button once         | Device will go to stationary mode |
+| In stationary / mobile mode | hold button for 4 seconds | Hard reset all configurations |
