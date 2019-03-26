@@ -111,9 +111,28 @@ The ApiConnector offers basic functions to manage the connection. It will keep t
 
 # State machine
 
-TODO write description
+The system in build with a state machine, where the main controller can be in only one state at the time. There are 3 "main" states:
+* Mobile mode - Used when you take the bgeigie out for a drive / walk
+* Stationary mode - Used when you put the bGeigie on the wall as fixed sensor
+* Config server - Does nothing but host a configuration server to connect to and change the wifi / api settings
 
 ![ESP-XBee state machine diagram](https://github.com/Safecast/bGeigieNanokit-Xbee/blob/development/designs/diagrams/esp-states.png)
+
+## Events
+
+Overview of all events in the state machine and how they are triggered:
+
+| Event name | Description | Used in state |
+| :-- | :-- | :-- | 
+|  e_button_pressed           | Press the mode button for less than 4 seconds | MobileMode <br/> StationaryMode <br/> PostInitialize <br/> ServerActive |
+|  e_button_long_pressed      | Press the mode button for more than 4 seconds | Active |
+|  e_controller_initialized   | After controller has been initialized | Initialize |
+|  e_post_init_time_passed    | 3 seconds passed in the post-init state | PostInitialize |
+|  e_server_initialized       | Config server has been initialized | SetupServer |
+|  e_connected                | WiFi connection has been made it the network | Connecting <br/> ConnectionError <br/> Reconnecting |
+|  e_API_available            | Ping to API was successful | TestApi |
+|  e_connection_lost          | Lost connection with the WiFi network | Connected |
+|  e_connection_failed        | Unable to connect to the WiFi network | Connecting <br/> Reconnecting |
 
 # Data process
 
