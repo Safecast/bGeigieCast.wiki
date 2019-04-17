@@ -5,6 +5,8 @@ On this page the software designs for the bGeigie ESP-XBee are described.
 * [State machine](#State-machine)
 * [Data process](#Data-process)
 
+
+
 # Summary
 
 The bGeigie ESP-XBee is an extension for the bGeigieNano kit. With this module the bGeigieNano can be used as a stationary (fixed) sensor, as well as the mobile sensor which we are all used to. 
@@ -26,17 +28,33 @@ The controller is the core of the system. It will get the data from the bGeigieC
 #### Provided interfaces
 
 | Interface | Description |
-| :--       | :--         |
-| espMode   | Button to toggle the mode of the ESP-XBee | 
+| :-- | :-- |
+| espMode   | Button to toggle the mode of the ESP-XBee |
 
 #### Required interfaces
 
 | Interface (Component) | Reason |
-| :-- | :-- | 
+| :-- | :-- |
 | dataReports (bGeigieController) | To retrieve measurements from the bGeigieController |
+| reporterControl (Reporter) | To report readings to bluetooth / API |
+| serverControl (ConfigServer) | To setup the config server |
+
+### Reporter 
+
+The reporter will receive data from the controller to report to the bluetooth and API connector.
+
+#### Provided interfaces
+
+| Interface         | Description |
+| :-- | :-- |
+| reporterControl   | Interface to control the reporter, command it to report readings |
+
+#### Required interfaces
+
+| Interface (Component) | Reason |
+| :-- | :-- |
 | bluetoothControl (Bluetooth) | To send the readings over bluetooth |
 | APIControler (APIConnector) | To send the readings to the API |
-| serverControl (ConfigServer) | To setup the config server |
 
 ### ConfigServer
 
@@ -53,14 +71,14 @@ Configurations that can be set:
 #### Provided interfaces
 
 | Interface | Description |
-| :--       | :--         |
-| serverControl | Functions to start, stop and manage the web server | 
-| deviceConfig  | Web interface to set new configurations | 
+| :-- | :-- |
+| serverControl | Functions to start, stop and manage the web server |
+| deviceConfig  | Web interface to set new configurations |
 
 #### Required interfaces
 
 | Interface (Component) | Reason |
-| :-- | :-- | 
+| :-- | :-- |
 | config (EspConfig) | Set new configurations, use existing configurations for initializing and provide information on the web server |
 
 ### EspConfig
@@ -70,7 +88,7 @@ Configuration component, offers some functions to store / retrieve configuration
 #### Provided interfaces
 
 | Interface | Description |
-| :--       | :--         |
+| :-- | :-- |
 | config | Functions to initialize, retrieve, store or reset data |
 
 #### Required interfaces
@@ -84,8 +102,8 @@ Component to control the bluetooth connection, send data over bluetooth. Contain
 #### Provided interfaces
 
 | Interface | Description |
-| :--       | :--         |
-| liveData  | Bluetooth endpoint to connect e.g. the safecast drive app | 
+| :-- | :-- |
+| liveData  | Bluetooth endpoint to connect e.g. the safecast drive app |
 | bluetoothControl | Functions to initialize and publish readings |
 
 #### Required interfaces
@@ -99,31 +117,35 @@ The ApiConnector offers basic functions to manage the connection. It will keep t
 #### Provided interfaces
 
 | Interface | Description |
-| :--       | :--         |
-| APIControl | Functions to start, stop and manage the API connector | 
+| :-- | :-- |
+| APIControl | Functions to start, stop and manage the API connector |
 
 #### Required interfaces
 
 | Interface (Component) | Reason |
-| :-- | :-- | 
+| :-- | :-- |
 | config (EspConfig) | Get the WiFi SSID, WiFi password, API key and server endpoint information |
-| api (API) | Interface provided by the safecast API, tt.safecast.org | 
+| api (API) | Interface provided by the safecast API, tt.safecast.org |
 
-# State machine
+# Internal processes
 
-The system in build with a state machine, where the main controller can be in only one state at the time. There are 3 "main" states:
-* Mobile mode - Used when you take the bgeigie out for a drive / walk
-* Stationary mode - Used when you put the bGeigie on the wall as fixed sensor
+The system in build with a state machine, where the _main controller_ can be in only one state at the time. There are 3 "main" modes:
 * Config server - Does nothing but host a configuration server to connect to and change the wifi / api settings
+* Active (Mobile) mode - Used when you take the bgeigie out for a drive / walk
+* Active (Stationary) mode - Used when you put the bGeigie on the wall as fixed sensor
 
-![ESP-XBee state machine diagram](https://github.com/Safecast/bGeigieNanokit-Xbee/blob/development/designs/diagrams/esp-states.png)
+There is also the _reporter_, which will handle the incoming readings, processing them and reporting the reading over bluetooth and to the API.
 
-## Events
+## Controller State Machine
 
-Overview of all events in the state machine and how they are triggered:
+![ESP-XBee state machine diagram](https://github.com/Safecast/bGeigieNanokit-Xbee/blob/development/designs/diagrams/controller-states.png)
+
+### Events
+
+Overview of all events in the controller state machine and how they are triggered:
 
 | Event name | Description | Used in state |
-| :-- | :-- | :-- | 
+| :-- | :-- | :-- |
 |  e_button_pressed           | Press the mode button for less than 4 seconds | MobileMode <br/> StationaryMode <br/> PostInitialize <br/> ServerActive |
 |  e_button_long_pressed      | Press the mode button for more than 4 seconds | Active |
 |  e_controller_initialized   | After controller has been initialized | Initialize |
@@ -133,6 +155,18 @@ Overview of all events in the state machine and how they are triggered:
 |  e_API_available            | Ping to API was successful | TestApi |
 |  e_connection_lost          | Lost connection with the WiFi network | Connected |
 |  e_connection_failed        | Unable to connect to the WiFi network | Connecting <br/> Reconnecting |
+
+## Reporter State Machine
+
+![ESP-XBee state machine diagram](https://github.com/Safecast/bGeigieNanokit-Xbee/blob/development/designs/diagrams/reporter-states.png)
+
+### Events
+
+Overview of all events in the reporter state machine and how they are triggered:
+
+| Event name | Description | Used in state |
+| :-- | :-- | :-- |
+
 
 # Data process
 
