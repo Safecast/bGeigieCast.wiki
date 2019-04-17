@@ -17,7 +17,7 @@ The main functions of the ESP-XBee are toggling between mobile and fixed mode, s
 
 The ESP-XBee is seen as a sub-component of the whole bGeigieNano system. Hardware wise, it will be plugged in the XBee socket on top of the Arduino FIO. This way it will communicate over hardware serial 2 (uart2). It also adds 3 external interfaces, the mode button (hardware), the bluetooth connection (which is the same as the BLEBee module) and a wifi access point for configurations.
 
-![component diagram](https://github.com/Safecast/bGeigieNanokit-Xbee/blob/development/designs/diagrams/components.png)
+![component diagram](https://github.com/Safecast/bGeigieNanokit-Xbee/blob/development/designs/software/components.png)
 
 ## Components descriptions 
 
@@ -138,7 +138,7 @@ There is also the _reporter_, which will handle the incoming readings, processin
 
 ## Controller State Machine
 
-![ESP-XBee state machine diagram](https://github.com/Safecast/bGeigieNanokit-Xbee/blob/development/designs/diagrams/controller-states.png)
+![ESP-XBee state machine diagram](https://github.com/Safecast/bGeigieNanokit-Xbee/blob/development/designs/software/controller-states.png)
 
 ### Events
 
@@ -158,7 +158,7 @@ Overview of all events in the controller state machine and how they are triggere
 
 ## Reporter State Machine
 
-![ESP-XBee state machine diagram](https://github.com/Safecast/bGeigieNanokit-Xbee/blob/development/designs/diagrams/reporter-states.png)
+![ESP-XBee state machine diagram](https://github.com/Safecast/bGeigieNanokit-Xbee/blob/development/designs/software/reporter-states.png)
 
 ### Events
 
@@ -172,4 +172,4 @@ Overview of all events in the reporter state machine and how they are triggered:
 
 TODO: Write description
 
-![Data process](https://github.com/Safecast/bGeigieNanokit-Xbee/blob/development/designs/diagrams/process-data.png)
+![Data process](https://github.com/Safecast/bGeigieNanokit-Xbee/blob/development/designs/software/process-data.png)
