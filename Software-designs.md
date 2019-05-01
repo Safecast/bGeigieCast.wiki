@@ -1,25 +1,24 @@
-On this page the software designs for the bGeigie ESP-XBee are described. 
+This page contains the software designs descriptions for the bGeigieCast. 
 
 * [Summary](#Summary)
 * [Components](#Components)
-* [State machine](#State-machine)
+* [Internal processes](#Internal-processes)
 * [Data process](#Data-process)
-
 
 
 # Summary
 
-The bGeigie ESP-XBee is an extension for the bGeigieNano kit. With this module the bGeigieNano can be used as a stationary (fixed) sensor, as well as the mobile sensor which we are all used to. 
+The bGeigieCast is an extension for the bGeigieNano kit. With this module the bGeigieNano can be used as a fixed sensor, as well as the mobile sensor which we are all used to. 
 
-The main functions of the ESP-XBee are toggling between mobile and fixed mode, sending average measurements to the API every 5 minutes and configuring the wifi. More about the functional descriptions can be found on the [software specification](https://github.com/Safecast/bGeigieNanokit-Xbee/wiki/Software-Specification) page.
+The main functions of the bGeigieCast are toggling between mobile and fixed mode, sending average measurements to the API every 5 minutes and configuring the wifi. More about the functional descriptions can be found on the [software specification](https://github.com/Safecast/bGeigieNanokit-Xbee/wiki/Software-Specification) page.
 
 # Components
 
-The ESP-XBee is seen as a sub-component of the whole bGeigieNano system. Hardware wise, it will be plugged in the XBee socket on top of the Arduino FIO. This way it will communicate over hardware serial 2 (uart2). It also adds 3 external interfaces, the mode button (hardware), the bluetooth connection (which is the same as the BLEBee module) and a wifi access point for configurations.
+The bGeigieCast is seen as a sub-component of the whole bGeigieNano system. Hardware wise, it will be plugged in the XBee socket on top of the Arduino FIO. This way it will communicate over hardware serial 2 (uart2). It also adds 3 external interfaces, the mode button (hardware), the bluetooth connection (which is the same as the BLEBee module) and a wifi access point for configurations.
 
-![component diagram](https://github.com/Safecast/bGeigieNanokit-Xbee/blob/development/designs/software/components.png)
+![component diagram](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/designs/software/components.png)
 
-## Components descriptions 
+## Components descriptions
 
 ### Controller 
 
@@ -29,7 +28,7 @@ The controller is the core of the system. It will get the data from the bGeigieC
 
 | Interface | Description |
 | :-- | :-- |
-| espMode   | Button to toggle the mode of the ESP-XBee |
+| espMode   | Button to toggle the mode of the bGeigieCast |
 
 #### Required interfaces
 
@@ -132,13 +131,13 @@ The ApiConnector offers basic functions to manage the connection. It will keep t
 The system in build with a state machine, where the _main controller_ can be in only one state at the time. There are 3 "main" modes:
 * Config server - Does nothing but host a configuration server to connect to and change the wifi / api settings
 * Active (Mobile) mode - Used when you take the bgeigie out for a drive / walk
-* Active (Stationary) mode - Used when you put the bGeigie on the wall as fixed sensor
+* Active (Fixed) mode - Used when you put the bGeigie on the wall as fixed sensor
 
 There is also the _reporter_, which will handle the incoming readings, processing them and reporting the reading over bluetooth and to the API.
 
 ## Controller State Machine
 
-![ESP-XBee state machine diagram](https://github.com/Safecast/bGeigieNanokit-Xbee/blob/development/designs/software/controller-states.png)
+![bGeigieCast: Controller state machine diagram](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/designs/software/controller-states.png)
 
 ### Events
 
@@ -146,19 +145,26 @@ Overview of all events in the controller state machine and how they are triggere
 
 | Event name | Description | Used in state |
 | :-- | :-- | :-- |
-|  e_button_pressed           | Press the mode button for less than 4 seconds | MobileMode <br/> StationaryMode <br/> PostInitialize <br/> ServerActive |
+|  e_button_pressed           | Press the mode button for less than 4 seconds | MobileMode <br/> FixedMode <br/> PostInitialize <br/> ServerActive |
 |  e_button_long_pressed      | Press the mode button for more than 4 seconds | Active |
 |  e_controller_initialized   | After controller has been initialized | Initialize |
 |  e_post_init_time_passed    | 3 seconds passed in the post-init state | PostInitialize |
 |  e_server_initialized       | Config server has been initialized | SetupServer |
-|  e_connected                | WiFi connection has been made it the network | Connecting <br/> ConnectionError <br/> Reconnecting |
-|  e_API_available            | Ping to API was successful | TestApi |
-|  e_connection_lost          | Lost connection with the WiFi network | Connected |
-|  e_connection_failed        | Unable to connect to the WiFi network | Connecting <br/> Reconnecting |
 
 ## Reporter State Machine
 
-![ESP-XBee state machine diagram](https://github.com/Safecast/bGeigieNanokit-Xbee/blob/development/designs/software/reporter-states.png)
+![bGeigieCast: Reporter state machine diagram](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/designs/software/reporter-states.png)
+
+### Events
+
+Overview of all events in the reporter state machine and how they are triggered:
+
+| Event name | Description | Used in state |
+| :-- | :-- | :-- |
+
+## Api connector State Machine
+
+![bGeigieCast: Api state machine diagram](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/designs/software/api-connector-states.png)
 
 ### Events
 
@@ -170,6 +176,6 @@ Overview of all events in the reporter state machine and how they are triggered:
 
 # Data process
 
-TODO: Write description
+Some overall view of the data flow. 
 
-![Data process](https://github.com/Safecast/bGeigieNanokit-Xbee/blob/development/designs/software/process-data.png)
+![Data process](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/designs/software/process-data.png)
