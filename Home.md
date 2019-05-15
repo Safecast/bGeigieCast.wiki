@@ -59,12 +59,12 @@ TODO: how to configure
 # RGB LED meaning
 
 | Color | Description |
+| :-- | :-- |
 | White (blinking) | Module is starting up, takes up to 10 seconds |
 | White | Module has been initialized |
 | Purple | Module is in configuration mode |
 | Blue | Module is in mobile mode |
-| Yellow | Module is in fixed mode, waiting for the first measurement to send. This 
- takes about 5 minutes|
+| Yellow | Module is in fixed mode, waiting for the first measurement to send. This takes about 5 minutes|
 | Green | The latest measurement has been successfully uploaded to the API |
 | Red | Something was wrong with the latest measurement or the WiFi connection |
 
