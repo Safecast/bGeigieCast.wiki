@@ -2,7 +2,8 @@ Welcome to the bGeigieNanokit-Xbee wiki!
 
 # bGeigieCast
 
-FANCY_IMAGE_1
+![bGeigieCast module](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/designs/images/bgeigiecast-module.png)
+
 
 # General information
 
@@ -48,25 +49,53 @@ Configurations for this can be set while in configuration mode.
 
 # Interacting with the module
 
+In the following 
+
+![bGeigieCast modes](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/designs/images/bGeigieCast-modes.png)
+
+## RGB LED meaning
+
+| Color         | Color (colorblind) | Description |
+| :--           | :--           | :-- |
+| White (BLink) | White (BLink) | Module is starting up, takes up to 10 seconds |
+| White         | White         | Module has been initialized, this state lasts 3 seconds |
+| Purple        | Purple        | Module is in configuration mode |
+| Blue          | Blue          | Module is in mobile mode |
+| Yellow        | Yellow        | Module is in fixed mode, waiting for the first measurement to send. This takes about 5 minutes|
+| Green         | Green         | The latest measurement has been successfully uploaded to the API |
+| Red           | Red           | Something was wrong with the latest measurement or the WiFi connection |
+
 ## Pressing the mode button
 
-TODO: When to press the button to get what you need
+| Current mode | What happens when I press the button? |
+| :--           | :--                   |
+| Initializing  | Nothing will happen   |
+| Configuration | Module will leave configuration mode and go to fixed / mobile mode* |
+| Mobile        | Module will go to fixed mode |
+| Fixed         | Module will go to mobile mode |
+
+\* The mode it will transition to is based on what mode the bGeigieCast was in 
 
 ## Configuring
 
-TODO: how to configure
+Follow these steps 
 
-# RGB LED meaning
+1. Set the bGeigieCast to config mode (See [this image](#interacting-with-the-module) how to get there)
+1. Open phone / laptop
+1. Connect to new WiFi network
+    1. The ssid is `bgeigie-ID`, where _ID_ is the id of your bGeigieNano
+    1. The password is `safecast`
+1. Open browser and navigate to [192\.168.1.5](http://192.168.1.5)
+1. Configure the device to your liking and press _Save_
 
-| Color | Description |
-| :-- | :-- |
-| White (blinking) | Module is starting up, takes up to 10 seconds |
-| White | Module has been initialized |
-| Purple | Module is in configuration mode |
-| Blue | Module is in mobile mode |
-| Yellow | Module is in fixed mode, waiting for the first measurement to send. This takes about 5 minutes|
-| Green | The latest measurement has been successfully uploaded to the API |
-| Red | Something was wrong with the latest measurement or the WiFi connection |
+### Available configurable settings
+
+The following settings can be configured
+
+| Setting       | Options           | What will happen?     |
+| :--           | :--               | :--                   |
+| TODO          |                   |                       |
+
 
 # Troubleshooting
 
@@ -74,4 +103,4 @@ TODO: how to configure
 
 # More information
 
-Links to other pages
+_Links to other pages_
