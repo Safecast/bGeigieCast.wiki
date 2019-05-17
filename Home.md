@@ -103,7 +103,7 @@ The following settings can be configured
 | **Device settings**       | | | |
 | bGeigieCast password      | _text input_          | `safecast`    | The password used to connect to the WiFi configuration server |
 | LED colors                | * `normal`<br> * `colorblind` | `normal`    | Choose between the default colors or the colorblind color set |
-| LED intensity             | `0`-`100` | `75`      | `0` will turn the LED off, `100` will be very bright |
+| LED intensity             | `5`-`100`             | `30`      | `5` will be very dim, `100` will be very bright |
 | **Connection settings**   | | | |
 | WiFi ssid                 | _text input_          | `your wifi ssid`    | The WiFi network to connect to |
 | WiFi password             | _text input_          | `yourwifipassword`    | The password for your the WiFi network, leave empty for no password|
