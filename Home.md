@@ -74,7 +74,12 @@ In the following
 | Mobile        | Module will go to fixed mode |
 | Fixed         | Module will go to mobile mode |
 
-\* The mode it will transition to is based on what mode the bGeigieCast was in 
+\*The module will save the mode it was in before restart, default is mobile mode.
+
+### Hard reset 
+To reset the whole module, you can press and hold the mode button for at least 4 
+seconds, then release it. 
+
 
 ## Configuring
 
@@ -92,10 +97,23 @@ Follow these steps
 
 The following settings can be configured
 
-| Setting       | Options           | What will happen?     |
-| :--           | :--               | :--                   |
-| TODO          |                   |                       |
 
+| Setting                   | Type / Values  | Default       | What does this mean?     |
+| :--                       | :--                   | :--           |:--                   |
+| **Device settings**       | | | |
+| bGeigieCast password      | _text input_          | `safecast`    | The password used to connect to the WiFi configuration server |
+| LED colors                | `normal`/`colorblind` | `normal`    | Choose between the default colors or the colorblind color set |
+| LED intensity             | `0`-`100` | `75`      | `0` will turn the LED off, `100` will be very bright |
+| **Connection settings**   | | | |
+| WiFi ssid                 | _text input_          | `your wifi ssid`    | The WiFi network to connect to |
+| WiFi password             | _text input_          | `yourwifipassword`    | The password for your the WiFi network, leave empty for no password|
+| Safecast API key          | _text input_          |  | You need an API key to upload directly to the API. Get your API key from [api.safecast.org](api.safecast.org)
+| Safecast server           | `development`/`production` | `development` | Which api to upload to, development can be used to test |
+| Upload frequency          | `5 minutes`/`30 seconds` | `5 minutes` | How often to upload the measurements to the API. 30 seconds only works in development mode |
+| **Location settings**     | | | |
+| Fixed mode gps usage      | `Use GPS`/`Use home location` | `Use GPS` | Using home location makes sure you always upload using the same location. Also, if the device is out of range, it will not upload the measurement |
+| Home latitude             | `-90.0`-`90.0`        | `0.0` | Latitude for home location |
+| Home longitude            | `-180.0`-`180.0`      | `0.0` | Longitude for home location |
 
 # Troubleshooting
 
