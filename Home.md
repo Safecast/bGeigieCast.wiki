@@ -102,16 +102,16 @@ The following settings can be configured
 | :--                       | :--                   | :--           |:--                   |
 | **Device settings**       | | | |
 | bGeigieCast password      | _text input_          | `safecast`    | The password used to connect to the WiFi configuration server |
-| LED colors                | `normal`/`colorblind` | `normal`    | Choose between the default colors or the colorblind color set |
+| LED colors                | * `normal`<br> * `colorblind` | `normal`    | Choose between the default colors or the colorblind color set |
 | LED intensity             | `0`-`100` | `75`      | `0` will turn the LED off, `100` will be very bright |
 | **Connection settings**   | | | |
 | WiFi ssid                 | _text input_          | `your wifi ssid`    | The WiFi network to connect to |
 | WiFi password             | _text input_          | `yourwifipassword`    | The password for your the WiFi network, leave empty for no password|
 | Safecast API key          | _text input_          |  | You need an API key to upload directly to the API. Get your API key from [api.safecast.org](api.safecast.org)
-| Safecast server           | `development`/`production` | `development` | Which api to upload to, development can be used to test |
-| Upload frequency          | `5 minutes`/`30 seconds` | `5 minutes` | How often to upload the measurements to the API. 30 seconds only works in development mode |
+| Safecast server           | * `development`<br> * `production` | `development` | Which api to upload to, development can be used to test |
+| Upload frequency          | * `5 minutes`<br> * `30 seconds` | `5 minutes` | How often to upload the measurements to the API. 30 seconds only works in development mode |
 | **Location settings**     | | | |
-| Fixed mode gps usage      | `Use GPS`/`Use home location` | `Use GPS` | Using home location makes sure you always upload using the same location. Also, if the device is out of range, it will not upload the measurement |
+| Fixed mode gps usage      | * `Use GPS`<br> * `Use home location` | `Use GPS` | Using home location makes sure you always upload using the same location. Also, if the device is out of range, it will not upload the measurement |
 | Home latitude             | `-90.0`-`90.0`        | `0.0` | Latitude for home location |
 | Home longitude            | `-180.0`-`180.0`      | `0.0` | Longitude for home location |
 
