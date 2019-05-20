@@ -14,16 +14,18 @@ So the question is, how can we wirelessly charge the bGeigie?
 
 ## Transmitters
 
-* Transmitter` - Name of the wireless transmitter with link
-* Price` - Price of the transmitter as of May 2019
-* Wattage` - How much Watt 
-* Waterproof` - Is waterproof (according to the retailer)
-* Uses dock` - Uses the safecast 3D printed dock
-* Compatible` - Charges bGeigie enough to run fixed mode indefinitely
-* Notable +` - Upsides for using this transmitter
-* Notable -` - Downsides for using this transmitter
+* `Transmitter` - Name of the wireless transmitter with link
+* `Retail` - Where the sample transmitters were bought
+* `Price` - Price of the transmitter as of May 2019
+* `Wattage` - How much Watt 
+* `Waterproof` - Is waterproof (according to the retailer)
+* `Uses dock` - Uses the safecast 3D printed dock
+* `Compatible` - Charges bGeigie enough to run fixed mode indefinitely
+* `Notable +` - Upsides for using this transmitter
+* `Notable -` - Downsides for using this transmitter
 
-| Transmitter   | Anker<sup>[amazon](https://www.amazon.co.jp/dp/B07FPCKNLD/)</sup> | EnergyPad<sup>[amazon](https://www.amazon.co.jp/dp/B077PVTSMV/)</sup> | PowerPort Qi<sup>[amazon](https://www.amazon.co.jp/dp/B07FPCKNLD/)</sup> | Inductive charging set<sup>[adafruit](https://www.adafruit.com/product/1407)</sup> | Universal QI<sup>[adafruit](https://www.adafruit.com/product/2162)</sup> |
+| Transmitter   | Anker | EnergyPad | PowerPort Qi | Inductive charging set | Universal QI |
+| Retail        | [amazon](https://www.amazon.co.jp/dp/B07FPCKNLD/) | [amazon](https://www.amazon.co.jp/dp/B077PVTSMV/) | [amazon](https://www.amazon.co.jp/dp/B07FPCKNLD/) | [adafruit](https://www.adafruit.com/product/1407) | [adafruit](https://www.adafruit.com/product/2162) |
 | :--           | :--       | :--       | :--       | :--       | :--       |
 | Price*        |           |           |           |           |           |
 | Wattage       |           |           |           |           |           |
