@@ -25,8 +25,8 @@ So the question is, how can we wirelessly charge the bGeigie?
 * `Notable -` - Downsides for using this transmitter
 
 | Transmitter   | Anker | EnergyPad | PowerPort Qi | Inductive charging set | Universal QI |
-| Retail        | [amazon](https://www.amazon.co.jp/dp/B07FPCKNLD/) | [amazon](https://www.amazon.co.jp/dp/B077PVTSMV/) | [amazon](https://www.amazon.co.jp/dp/B07FPCKNLD/) | [adafruit](https://www.adafruit.com/product/1407) | [adafruit](https://www.adafruit.com/product/2162) |
 | :--           | :--       | :--       | :--       | :--       | :--       |
+| Retail        | [amazon](https://www.amazon.co.jp/dp/B07FPCKNLD/) | [amazon](https://www.amazon.co.jp/dp/B077PVTSMV/) | [amazon](https://www.amazon.co.jp/dp/B07FPCKNLD/) | [adafruit](https://www.adafruit.com/product/1407) | [adafruit](https://www.adafruit.com/product/2162) |
 | Price*        |           |           |           |           |           |
 | Wattage       |           |           |           |           |           |
 | Waterproof    |           |           |           |           |           |
