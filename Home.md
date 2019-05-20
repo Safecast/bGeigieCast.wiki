@@ -49,7 +49,11 @@ Configurations for this can be set while in configuration mode.
 
 # Interacting with the module
 
-In the following 
+Interaction with the module is quite simple, as there is only a single button. In the 
+following diagram, the different modes and LED representations are described. 
+
+After turning the device on, the module will start in "Initializing" mode. Once it 
+stops blinking, it is initialized and ready to use.
 
 ![bGeigieCast modes](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/images/module/mode-flow.png)
 
@@ -67,9 +71,12 @@ In the following
 
 ## Pressing the mode button
 
+Since there is only a single button, 
+
 | Current mode | What happens when I press the button? |
 | :--           | :--                   |
 | Initializing  | Nothing will happen   |
+| Initialized   | Module will go to configuration mode |
 | Configuration | Module will leave configuration mode and go to fixed / mobile mode* |
 | Mobile        | Module will go to fixed mode |
 | Fixed         | Module will go to mobile mode |
@@ -77,6 +84,7 @@ In the following
 \*The module will save the mode it was in before restart, default is mobile mode.
 
 ### Hard reset 
+
 To reset the whole module, you can press and hold the mode button for at least 4 
 seconds, then release it. 
 
@@ -85,15 +93,15 @@ seconds, then release it.
 
 Follow these steps 
 
-1. Set the bGeigieCast to config mode (See [this image](#interacting-with-the-module) how to get there)
-1. Open phone / laptop
-1. Connect to new WiFi network
-    1. The ssid is `bgeigie-ID`, where _ID_ is the id of your bGeigieNano
-    1. The password is `safecast`
-1. Open browser and navigate to [192\.168.1.5](http://192.168.1.5)
-1. Configure the device to your liking and press _Save_
+1. Set the bGeigieCast to config mode (See [this image](#interacting-with-the-module) how to get there).
+1. Open phone / laptop.
+1. Connect to new WiFi network.
+    1. The ssid is `bgeigie-ID`, where _ID_ is the id of your bGeigieNano.
+    1. The (default) password is `safecast`.
+1. Open browser and navigate to [192\.168.1.5](http://192.168.1.5).
+1. Configure the device and press _Submit_ to save.
 
-### Available configurable settings
+### Available settings
 
 The following settings can be configured
 
@@ -114,6 +122,15 @@ The following settings can be configured
 | Fixed mode gps usage      | * `Use GPS`<br> * `Use home location` | `Use GPS` | Using home location makes sure you always upload using the same location. Also, if the device is out of range, it will not upload the measurement |
 | Home latitude             | `-90.0`-`90.0`        | `0.0` | Latitude for home location |
 | Home longitude            | `-180.0`-`180.0`      | `0.0` | Longitude for home location |
+
+### Other things to do in config mode
+
+Currently there is nothing else to do in config mode... but in the near future the 
+following features are being looked at:
+
+* Update (OTA)
+* Test wifi / API connection
+* Test current measurements
 
 # Troubleshooting
 
