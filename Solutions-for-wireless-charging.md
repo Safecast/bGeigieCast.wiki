@@ -10,20 +10,28 @@ So the question is, how can we wirelessly charge the bGeigie?
 
 ## The dock
 
-As part of the 
+
 
 ## Transmitters
 
-* Transmitter - Name of the wireless transmitter with link
-* Price - Price of the transmitter as of May 2019
-* Wattage - How much Watt 
-* Waterproof - Is waterproof (according to the retailer)
-* Uses dock - Uses the safecast 3D printed dock
-* Compatible - Works with the bGeigieNano
+* Transmitter` - Name of the wireless transmitter with link
+* Price` - Price of the transmitter as of May 2019
+* Wattage` - How much Watt 
+* Waterproof` - Is waterproof (according to the retailer)
+* Uses dock` - Uses the safecast 3D printed dock
+* Compatible` - Charges bGeigie enough to run fixed mode indefinitely
+* Notable +` - Upsides for using this transmitter
+* Notable -` - Downsides for using this transmitter
 
-| Transmitter | Price* | Wattage | Waterproof | Uses dock | Works with bGeigie |
-| :--         | :--    | :--     | :--        | :--       | :--                |
-| Name<sup>[link](http://about:blank)</sup> | 0 | 5 | Yes | Yes | Yes |
+| Transmitter   | Anker<sup>[amazon](https://www.amazon.co.jp/dp/B07FPCKNLD/)</sup> | EnergyPad<sup>[amazon](https://www.amazon.co.jp/dp/B077PVTSMV/)</sup> | PowerPort Qi<sup>[amazon](https://www.amazon.co.jp/dp/B07FPCKNLD/)</sup> | Inductive charging set<sup>[adafruit](https://www.adafruit.com/product/1407)</sup> | Universal QI<sup>[adafruit](https://www.adafruit.com/product/2162)</sup> |
+| :--           | :--       | :--       | :--       | :--       | :--       |
+| Price*        |           |           |           |           |           |
+| Wattage       |           |           |           |           |           |
+| Waterproof    |           |           |           |           |           |
+| Uses dock     |           |           |           |           |           |
+| Compatible    |           |           |           |           |           |
+| Notable +     |           |           |           |           |           |
+| Notable -     |           |           |           |           |           |
 
 
 ## Receivers
