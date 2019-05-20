@@ -2,7 +2,7 @@ Welcome to the bGeigieNanokit-Xbee wiki!
 
 # bGeigieCast
 
-![bGeigieCast module](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/designs/images/bgeigiecast-module.png)
+![bGeigieCast module](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/images/module/module.png)
 
 
 # General information
@@ -51,7 +51,7 @@ Configurations for this can be set while in configuration mode.
 
 In the following 
 
-![bGeigieCast modes](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/designs/images/bGeigieCast-modes.png)
+![bGeigieCast modes](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/images/module/mode-flow.png)
 
 ## RGB LED meaning
 
