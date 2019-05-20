@@ -2,8 +2,15 @@ Welcome to the bGeigieNanokit-Xbee wiki!
 
 # bGeigieCast
 
-![bGeigieCast module](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/images/module/module.png)
+* [General information](#general-information)
+* [Hardware](#hardware)
+* [Modes](#modes)
+* [Using the module](#using-the-module)
+* [Troubleshooting](#troubleshooting)
 
+#
+
+![bGeigieCast module](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/images/module/module.png)
 
 # General information
 
@@ -47,7 +54,7 @@ The module will publish measurements every 5 minutes directly to the API.
 Configurations for this can be set while in configuration mode.
 
 
-# Interacting with the module
+# Using the module
 
 Interaction with the module is quite simple, as there is only a single button. In the 
 following diagram, the different modes and LED representations are described. 
@@ -59,7 +66,10 @@ stops blinking, it is initialized and ready to use.
 
 ## RGB LED meaning
 
-| Color         | Color (colorblind) | Description |
+Colors that indicate the current mode of the module. In the configurations there is an
+option to change between default and colorblind colors.
+
+| Default       | Colorblind    | Description |
 | :--           | :--           | :-- |
 | White (BLink) | White (BLink) | Module is starting up, takes up to 10 seconds |
 | White         | White         | Module has been initialized, this state lasts 3 seconds |
@@ -71,7 +81,7 @@ stops blinking, it is initialized and ready to use.
 
 ## Pressing the mode button
 
-Since there is only a single button, 
+One button to control the modes:
 
 | Current mode | What happens when I press the button? |
 | :--           | :--                   |
@@ -88,12 +98,11 @@ Since there is only a single button,
 To reset the whole module, you can press and hold the mode button for at least 4 
 seconds, then release it. 
 
-
 ## Configuring
 
 Follow these steps 
 
-1. Set the bGeigieCast to config mode (See [this image](#interacting-with-the-module) how to get there).
+1. Set the bGeigieCast to config mode (See [this image](#using-the-module) how to get there).
 1. Open phone / laptop.
 1. Connect to new WiFi network.
     1. The ssid is `bgeigie-ID`, where _ID_ is the id of your bGeigieNano.
