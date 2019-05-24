@@ -6,7 +6,7 @@ Welcome to the bGeigieNanokit-Xbee wiki!
 * [Hardware](#hardware)
 * [Modes](#modes)
 * [Using the module](#using-the-module)
-* [Configuring and updateing](#configuring-and-updating)
+* [Configuring and updating](#configuring-and-updating)
 * [Join development](#join-development)
 * [Troubleshooting](#troubleshooting)
 
