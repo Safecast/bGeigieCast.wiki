@@ -1,6 +1,6 @@
 # BgeigieCast development
 
-Some instructions how to set up your development environment to develop and compile the firmware to your bGeigieCast!
+Some instructions how to set up your development environment to develop and compile the firmware to your bGeigieCast! 
 
 # Fork/Clone the repository
 
@@ -18,3 +18,14 @@ blah blah blah
 
 (link to pio manual)
 
+# Upload firmware
+
+How to upload 
+
+## Extra hardware
+
+XBee FTDI breakout board instructions
+
+## OTA
+
+See user manual
