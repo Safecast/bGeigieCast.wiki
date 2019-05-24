@@ -28,4 +28,4 @@ XBee FTDI breakout board instructions
 
 ## OTA
 
-See user manual
+See [[user manual|home#update-firmware]].

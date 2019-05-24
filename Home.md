@@ -6,6 +6,7 @@ Welcome to the bGeigieNanokit-Xbee wiki!
 * [Hardware](#hardware)
 * [Modes](#modes)
 * [Using the module](#using-the-module)
+* [Join development](#join-development)
 * [Troubleshooting](#troubleshooting)
 
 #
@@ -98,22 +99,51 @@ One button to control the modes:
 To reset the whole module, you can press and hold the mode button for at least 4 
 seconds, then release it. 
 
-## Configuring
+# Configuring and updating
 
-Follow these steps 
+In configuration you can change the settings and update the firmware (OTA).
 
-1. Set the bGeigieCast to config mode (See [this image](#using-the-module) how to get there).
-1. Open phone / laptop.
+## How to get there
+
+The first thing to do is enter the configuration mode (see [here](#using-the-module)). Once the 
+module enters this mode, there will be 2 things that can happen: Connect through WiFi, or start 
+as an access point.
+
+1. Module enters configuration mode
+1. ~ Checks if WiFi credentials are configured
+1. ~ Connects to WiFi network
+* If these steps succeeded, you can now connect to the module following [these steps](#config-server-with-wifi)
+* If no WiFi connection could be made, you can connect [these steps](#config-server-without-wifi-first-time)
+
+
+<em>
+Note:<br> 
+There is currently no visual feedback from the module how to connect. You can check the available
+WiFi networks if the bgeigie shows up. If so, it has started his own access point, else you can 
+use the wifi steps.
+</em>
+
+### Access module without WiFi (first time)
+
+These steps are for configuring the module when there is no WiFi network configured or available.
+This would be the first time setup (after hard reset) or when outside of the network range.
+
+1. Set the bGeigieCast to configuration mode.
 1. Connect to new WiFi network.
-    1. The ssid is `bgeigie-ID`, where _ID_ is the id of your bGeigieNano.
+    1. The ssid is `bgeigieID`, where _ID_ is the id of your bGeigieNano.
     1. The (default) password is `safecast`.
 1. Open browser and navigate to [192\.168.1.5](http://192.168.1.5).
-1. Configure the device and press _Submit_ to save.
 
-### Available settings
+### Access module with WiFi
+
+1. Set the bGeigieCast to configuration mode .
+1. Connect to the same WiFi network as configured on the module.
+1. Open browser and navigate to [bgeigieID.local](http://bgeigieID.local/), where _ID_ is the id 
+of your bGeigieNano.
+
+## Available settings
 
 The following settings can be configured
-
 
 | Setting                   | Type / Values  | Default       | What does this mean?     |
 | :--                       | :--                   | :--           |:--                   |
@@ -132,14 +162,19 @@ The following settings can be configured
 | Home latitude             | `-90.0`-`90.0`        | `0.0` | Latitude for home location |
 | Home longitude            | `-180.0`-`180.0`      | `0.0` | Longitude for home location |
 
-### Other things to do in config mode
+## Update firmware
 
-Currently there is nothing else to do in config mode... but in the near future the 
-following features are being looked at:
+Update using OTA description
 
-* Update (OTA)
-* Test wifi / API connection
-* Test current measurements
+* Download latest firmware from github (link)
+* Go to [bgeigieID.local/update](http://bgeigieID.local/update), where _ID_ is the id 
+  of your bGeigieNano.
+* Upload the firmware.bin
+* Success
+
+# Join development
+
+Set up your [[development environment|Development-environment]].
 
 # Troubleshooting
 
