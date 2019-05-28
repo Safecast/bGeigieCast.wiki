@@ -167,7 +167,7 @@ The following settings can be configured
 
 Update using OTA description
 
-* Download latest firmware from github (link)
+* Download latest firmware from github, located in the repository`firmware/firmware.bin`
 * Go to [bgeigieID.local/update](http://bgeigieID.local/update), where _ID_ is the id 
   of your bGeigieNano.
 * Upload the firmware.bin
@@ -175,7 +175,8 @@ Update using OTA description
 
 # Join development
 
-Set up your [[development environment|Development-environment]].
+Follow the [[development environment|Development-environment]] manual to set up your own development 
+environment. 
 
 # Troubleshooting
 

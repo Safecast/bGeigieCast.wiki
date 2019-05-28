@@ -4,11 +4,16 @@ Some instructions how to set up your development environment to develop and comp
 
 # Fork/Clone the repository
 
+
+
 # Choose your software
+
+The repository has been set up so it works with the good old Arduino IDE, as well as the PlatformIO
+IDE. 
 
 ## Arduino IDE
 
-blah blah blah
+Arduino 
 
 (link to arduino manual)
 
