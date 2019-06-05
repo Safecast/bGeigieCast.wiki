@@ -1,187 +1,32 @@
-Welcome to the bGeigieNanokit-Xbee wiki!
+Welcome to the bGeigieCast wiki! This documentation will guide you through the process of and using your Safecast 
+bGeigieCast extension module for the bGeigieNano.
 
 # bGeigieCast
 
-* [General information](#general-information)
-* [Hardware](#hardware)
-* [Modes](#modes)
-* [Using the module](#using-the-module)
-* [Configuring and updating](#configuring-and-updating)
-* [Join development](#join-development)
-* [Troubleshooting](#troubleshooting)
+If you get stuck, try checking this wiki documentation. You can also get help from these sources:
 
-#
+* [[Quick start guide|Quick-start-guide]]
+* [[User manual|User-manual]]
+* [[Set up your development environment|Development-environment]]
+* [[Software specification|Software-Specification]]
+* [[Software designs|Software-designs]]
 
-![bGeigieCast module](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/images/module/module.png)
+Welcome to the bGeigie Nano Kit wiki! 
 
-# General information
+For the latest commits, see [https://github.com/Safecast/bGeigieNanoKit/commits/master](https://github.com/Safecast/bGeigieNanoKit/commits/master).
 
-The bGeigieCast module was created to solve an issue with the existing bGeigieNano: 
-The bGeigieNano can only be used as a mobile sensor. With the bGeigieCast module, the
-bGeigieNano can configures as a fixed sensor and send measurements directly to the API,
-without the need to manually upload log files.
+Contribute to the Safecast user community on GitHub! You can revise and add to the documentation using [markdown syntax](http://daringfireball.net/projects/markdown/syntax).
 
-# Hardware
+# Issues and support 
 
-The bGeigieCast is a XBee module, which should be placed on top of the FIO (it replaces
-the BLEBee). The module consists of an ESP32 micro controller, a power switch, a mode 
-button, and an RGB LED.
+Both are handled at [the Safecast users group at Google Groups](https://groups.google.com/group/safecast-japan)
 
-Additional hardware for a complete fixed mode sensor are:
+### Other Helpful Links
 
-* Wireless charging dock
-* Wireless receiver, connected to the bGeigieNano
-* Wireless transmitter
+* [Safecast website](http://blog.safecast.org/) (Also see the links on the homepage)
+* [Safecast Devices Discussions and Support](https://groups.google.com/forum/#!forum/safecast-devices) 
+* [Safecast API](https://api.safecast.org/) - The kit uses the Safecast API to add your readings to the Safecast dataset. Data can be submitted through an Apple audio cord or optional XBee (Wifi or BLE-enabled) chip, from an SD card via the API menu, or an emailed log. For more information, see [["Sean's Useful Data"|http://blog.safecast.org/2014/01/useful-data/]]. 
+* [[Safecast App|https://itunes.apple.com/us/app/safecast/id571167450]] - The mobile app is currently available for iOS only. It is built on top of Geiger Bot, a radiation detection, mapping, and sharing app. To learn more about the app, see the [[Geiger Bot documentation|https://sites.google.com/site/geigerbot/docs]].
+* The [Safecast bGeigie Nano GitHub technical archive](https://github.com/Safecast/bGeigieNanoKit/)
 
-For more information about the wireless charging parts, check out SOME_OTHER_DOCUMENT
-
-# Modes
-
-The bGeigieCast module knows 3 modes, one for configuring the module and two others 
-for handling the measurements in different ways.
-
-## Configuration mode
-
-Allows the user to connect to the module and configure different settings
-
-
-## Mobile mode
-
-The module will publish measurements over bluetooth. Apps like Safecast Drive can be 
-used to connect to the bGeigieCast
-
-
-## Fixed mode
-The module will publish measurements every 5 minutes directly to the API. 
-Configurations for this can be set while in configuration mode.
-
-
-# Using the module
-
-Interaction with the module is quite simple, as there is only a single button. In the 
-following diagram, the different modes and LED representations are described. 
-
-After turning the device on, the module will start in "Initializing" mode. Once it 
-stops blinking, it is initialized and ready to use.
-
-![bGeigieCast modes](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/images/module/mode-flow.png)
-
-## RGB LED meaning
-
-Colors that indicate the current mode of the module. In the configurations there is an
-option to change between default and colorblind colors.
-
-| Default       | Colorblind    | Description |
-| :--           | :--           | :-- |
-| White (BLink) | White (BLink) | Module is starting up, takes up to 10 seconds |
-| White         | White         | Module has been initialized, this state lasts 3 seconds |
-| Purple        | Purple        | Module is in configuration mode |
-| Blue          | Blue          | Module is in mobile mode |
-| Yellow        | Yellow        | Module is in fixed mode, waiting for the first measurement to send. This takes about 5 minutes|
-| Green         | Green         | The latest measurement has been successfully uploaded to the API |
-| Red           | Red           | Something was wrong with the latest measurement or the WiFi connection |
-
-## Pressing the mode button
-
-One button to control the modes:
-
-| Current mode | What happens when I press the button? |
-| :--           | :--                   |
-| Initializing  | Nothing will happen   |
-| Initialized   | Module will go to configuration mode |
-| Configuration | Module will leave configuration mode and go to fixed / mobile mode* |
-| Mobile        | Module will go to fixed mode |
-| Fixed         | Module will go to mobile mode |
-
-\*The module will save the mode it was in before restart, default is mobile mode.
-
-### Hard reset 
-
-To reset the whole module, you can press and hold the mode button for at least 4 
-seconds, then release it. 
-
-# Configuring and updating
-
-In configuration you can change the settings and update the firmware (OTA).
-
-## How to get there
-
-The first thing to do is enter the configuration mode (see [here](#using-the-module)). Once the 
-module enters this mode, there will be 2 things that can happen: Connect through WiFi, or start 
-as an access point.
-
-1. Module enters configuration mode
-1. ~ Checks if WiFi credentials are configured
-1. ~ Connects to WiFi network
-* If these steps succeeded, you can now connect to the module following [these steps](#config-server-with-wifi)
-* If no WiFi connection could be made, you can connect [these steps](#config-server-without-wifi-first-time)
-
-
-<em>
-Note:<br> 
-There is currently no visual feedback from the module how to connect. You can check the available
-WiFi networks if the bgeigie shows up. If so, it has started his own access point, else you can 
-use the wifi steps.
-</em>
-
-### Access module without WiFi (first time)
-
-These steps are for configuring the module when there is no WiFi network configured or available.
-This would be the first time setup (after hard reset) or when outside of the network range.
-
-1. Set the bGeigieCast to configuration mode.
-1. Connect to new WiFi network.
-    1. The ssid is `bgeigieID`, where _ID_ is the id of your bGeigieNano.
-    1. The (default) password is `safecast`.
-1. Open browser and navigate to [192\.168.1.5](http://192.168.1.5).
-
-### Access module with WiFi
-
-1. Set the bGeigieCast to configuration mode .
-1. Connect to the same WiFi network as configured on the module.
-1. Open browser and navigate to [bgeigieID.local](http://bgeigieID.local/), where _ID_ is the id 
-of your bGeigieNano.
-
-## Available settings
-
-The following settings can be configured
-
-| Setting                   | Type / Values  | Default       | What does this mean?     |
-| :--                       | :--                   | :--           |:--                   |
-| **Device settings**       | | | |
-| bGeigieCast password      | _text input_          | `safecast`    | The password used to connect to the WiFi configuration server |
-| LED colors                | * `normal`<br> * `colorblind` | `normal`    | Choose between the default colors or the colorblind color set |
-| LED intensity             | `5`-`100`             | `30`      | `5` will be very dim, `100` will be very bright |
-| **Connection settings**   | | | |
-| WiFi ssid                 | _text input_          | `your wifi ssid`    | The WiFi network to connect to |
-| WiFi password             | _text input_          | `yourwifipassword`    | The password for your the WiFi network, leave empty for no password|
-| Safecast API key          | _text input_          |  | You need an API key to upload directly to the API. Get your API key from [api.safecast.org](api.safecast.org)
-| Safecast server           | * `development`<br> * `production` | `development` | Which api to upload to, development can be used to test |
-| Upload frequency          | * `5 minutes`<br> * `30 seconds` | `5 minutes` | How often to upload the measurements to the API. 30 seconds only works in development mode |
-| **Location settings**     | | | |
-| Fixed mode gps usage      | * `Use GPS`<br> * `Use home location` | `Use GPS` | Using home location makes sure you always upload using the same location. Also, if the device is out of range, it will not upload the measurement |
-| Home latitude             | `-90.0`-`90.0`        | `0.0` | Latitude for home location |
-| Home longitude            | `-180.0`-`180.0`      | `0.0` | Longitude for home location |
-
-## Update firmware
-
-Update using OTA description
-
-* Download latest firmware from github, located in the repository`firmware/firmware.bin`
-* Go to [bgeigieID.local/update](http://bgeigieID.local/update), where _ID_ is the id 
-  of your bGeigieNano.
-* Upload the firmware.bin
-* Success
-
-# Join development
-
-Follow the [[development environment|Development-environment]] manual to set up your own development 
-environment. 
-
-# Troubleshooting
-
---
-
-# More information
-
-_Links to other pages_
+If you need further help after reviewing these links, please contact us at [info@safecast.org](mailto:info@safecast.org).
