@@ -69,8 +69,8 @@ _(Image: The connection settings page)_
 
 # Testing the module
 
-
+...
 
 # Prepare for long time fixed sensor
 
-_Links to other pages_
+...
