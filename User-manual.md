@@ -111,8 +111,8 @@ as an access point.
 1. Module enters configuration mode
 1. ~ Checks if WiFi credentials are configured
 1. ~ Connects to WiFi network
-* If these steps succeeded, you can now connect to the module following [these steps](#config-server-with-wifi)
-* If no WiFi connection could be made, you can connect [these steps](#config-server-without-wifi-first-time)
+* If these steps succeeded, you can now connect to the module following [these steps](#access-module-with-wifi)
+* If no WiFi connection could be made, you can connect [these steps](#access-module-without-wifi-first-time)
 
 
 <em>

@@ -11,6 +11,9 @@ The following things are needed to setup your bGeigieCast for first time use
 * Fully working bGeigieNano kit
 * bGeigieCast module
 * A mobile phone or laptop that can connect to a WiFi access point
+* A Safecast API Key
+    * Get your API key from [api.safecast.org](https://api.safecast.org/en-US/dashboard)
+    * (_Login_ -> _Dashboard_ -> _Retrieve your API key_)
 
 # Plug in the module
 
@@ -51,13 +54,25 @@ Open your mobile phone or laptop and open the list of available WiFi networks. I
 network will show up with the name `bgeigie1346` (where `1346` is your unique bGeigie ID).
 Connect to this network, the default password is `safecast`.
 
+_Note: by connecting to this endpoint, internet connection will no longer be available on your 
+phone / laptop while connected to the bGeigieCast._
+
 ![Image: Available WiFi networks](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/images/quick_start_guide/available_wifi_networks.png)
 
 _(Image: List of available WiFi networks, the bGeigieCast network marked with red)_
 
 **Step 4: Configure the module for fixed mode**
 
-(TODO: browse to page, important settings)
+Open your browser and connect directly to [192\.168\.5\.1](http://192.168.5.1). This page will 
+show a landing page. From here, go to _Configure_ -> _Connection settings_.  Then fill in the 
+following settings required for fixed mode:
+
+* WiFi network name
+    * Your home WiFi network
+* WiFi password
+    * Your home WiFi network password
+* API Key
+    * API key for the Safecast API 
 
 ![Image: Connection settings](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/images/quick_start_guide/connection_settings.png)
 
@@ -65,7 +80,8 @@ _(Image: The connection settings page)_
 
 **Step 5: Other configurations _(optional)_**
 
-(LINK TO USER MANUAL FOR MORE INFORMATION)
+For more information about the settings and their description, see the 
+[[User manual|User-manual#available-settings]].
 
 # Testing the module
 
