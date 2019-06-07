@@ -21,11 +21,15 @@ The module is designed to be plug and play, so simply plug on the module on the 
 socket on the bGeigieNano. If you use a BLEBee bluetooth module, the bGeigieCast module 
 will replace this.
 
-(PHOTO MODULE ON BGEIGIE)
+![Image: Available WiFi networks](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/images/quick_start_guide/bgeigienano_with_bgeigiecast.png)
+
+_(Image: bGeigieCast plugged on the bGeigieNano)_
 
 # Configure the module
 
 The following steps will guide you through the configuration process
+
+---
 
 **Step 1: Turn on the bGeigieNano**
 
@@ -38,6 +42,8 @@ _Note: make sure the module is also powered on._
 
 _(Image: bGeigieCast white LED, blinking when initializing)_
 
+---
+
 **Step 2: Go into config mode**
 
 Once the LED stops blinking (solid white color), press the button to enter configuration mode. 
@@ -47,6 +53,8 @@ to a solid purple color.
 ![Image: Config mode LED](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/images/quick_start_guide/module_config_mode_led.png)
 
 _(Image: bGeigieCast purple LED, now in configuration mode)_
+
+---
 
 **Step 3: Connect to the module**
 
@@ -61,6 +69,8 @@ phone / laptop while connected to the bGeigieCast._
 
 _(Image: List of available WiFi networks, the bGeigieCast network marked with red)_
 
+---
+
 **Step 4: Configure the module for fixed mode**
 
 Open your browser and connect directly to [192\.168\.5\.1](http://192.168.5.1). This page will 
@@ -74,9 +84,18 @@ following settings required for fixed mode:
 * API Key
     * API key for the Safecast API 
 
+**!! Important !!**
+
+The configuration server will try to connect to the wifi network before starting its own access
+point. After configuring the WiFi credentials, restarting the bGeigieCase and entering 
+configuration mode again, it will not be reachable at [192\.168\.5\.1](http://192.168.5.1), 
+but instead you have to use http://bgeigie1346.local/ (where 1346 is your bGeigieNano ID).
+
 ![Image: Connection settings](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/images/quick_start_guide/connection_settings.png)
 
 _(Image: The connection settings page)_
+
+---
 
 **Step 5: Other configurations _(optional)_**
 
@@ -85,7 +104,27 @@ For more information about the settings and their description, see the
 
 # Testing the module
 
-...
+_Optional_
+
+To test the WiFi connection, the API key and publishing the measurements to the API, follow 
+these steps:
+
+1. Go to connection settings
+1. Set Safecast server to _Development_
+1. Set frequency to _30 seconds_ (Optional, but faster for testing)
+1. Go to fixed mode
+    1. Press the button to leave configuration mode, this will bring you to your last used 
+    mode (default mobile mode, blue LED)
+    1. If in mobile mode, press the button to go to fixed mode (Yellow-ish LED)
+1. The LED will turn green after 5 minutes (or 30 seconds if you changed the frequency)
+1. Check your measurements on WHERE_DO_WE_LINK_HERE_URL
+1. Everything is working! You can change the configuration back to _Production_
+
+**Help! The LED turned red!**
+
+Please check the following:
+
+* The bGeigieNano has 
 
 # Prepare for long time fixed sensor
 
