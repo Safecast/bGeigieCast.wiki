@@ -12,34 +12,31 @@ but also easily take the device for a drive.
 
 So the question is, in what way can the bGeigieNano be charged wirelessly?
 
-## 
+## M
 
 * What hardware is available?
 * Does the wireless charging affect the sensor?
 
-# Wireless charging hardware
+# Wireless charging sets
 
-## The dock
+What wireless transmitters are available to use for charging the bGeigieNano? A list of criteria is made to compare different transmitters from various makes.
 
+## Criteria 
 
-
-## Wireless charging sets
-
-
-
-### Criteria 
+List of criteria and reasoning
 
 * `Price` - Price of the transmitter as of May 2019
 * `Wattage` - Transmitter Wattage
 * `Wattage` - Transmitter Voltage 
 * `Waterproof` - Is waterproof (according to the retailer)
 * `Uses dock` - Uses the safecast 3D printed dock
+* `Fits dock` - Fits in the current dock design
 * `Universial QI` - Supports the universal QI standard
 * `Compatible` - Charges bGeigie enough to run fixed mode indefinitely
 * `Notable +` - Upsides for using this transmitter
 * `Notable -` - Downsides for using this transmitter
 
-### Options
+## Options
 
 For this experiment, the following wireless chargers were bought to try out
 
@@ -54,25 +51,30 @@ For this experiment, the following wireless chargers were bought to try out
 1. Universal QI ([Adafruit](https://www.adafruit.com/product/2162))
     * Wireless transmitter breakout board, used in earlier prototype of the dock
 
-For the receiver, we used the Universal QIreceiver module from [Adafruit](https://www.adafruit.com/product/1901). This 
-One works with all QI qualified transmitters. The _(4.) Inductive charging set_  has its own receiver
+### Receivers
+
+For the receiver, we used the Universal [QIreceiver module from Adafruit](https://www.adafruit.com/product/1901). This 
+One works with all Qi qualified transmitters. The _(4.) Inductive charging set_  has its own receiver
 as part of the set, and is not QI compatible.
 
-### Data
+## Data
 
 | **Transmitter**   | **Anker** | **EnergyPad** | **PowerPort Qi** | **Inductive charging set** | **Universal QI** |
 | :--           | :--       | :--       | :--       | :--       | :--       |
 | Price*        | ￥2999     | ￥1600    | ￥1577    | $9.95     | $26.95    |
 | Wattage       | 10W       | 10W       | 7.5W/10W  | 10W       | 5W        |
 | Voltage       | 5V        | 5V        | 5V        | 5V        | 5V        |
-| Waterproof    | No        | Yes       | Yes       | No        | No        |
+| Waterproof    | No        | No        | Yes       | No        | No        |
 | Uses dock     | No        | Yes       | Yes       | Yes       | Yes       |
-| Universial QI | Yes       | Yes       | Yes       | No        | Yes       |
+| Fits dock     | -         | No        | Yes       | Yes       | Yes       |
+| Universial Qi | Yes       | Yes       | Yes       | No        | Yes       |
 | Compatible    | Yes       | Yes       | Yes       | Yes       | Yes       |
 
-## Receivers
+## Conclusion
 
-Placement of the receiver, precision
+The **EnergyPad** has the most potential, it's both waterproof and fits in the current dock design. It works well with the bGeigieNano. It is also Qi qualified, so it could be replaced with another charger of choice without changing the receiver.
+
+Another option is the **Anker**, which is not waterproof but it's a dock in itself. This is a great option for a wireless charger indoors.
 
 # Effect on the Geiger-Müller sensor
 
