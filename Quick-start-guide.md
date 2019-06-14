@@ -124,6 +124,10 @@ these steps:
 1. Select the current date on the top-left or select "last 1 hour". You should see your measurements in a graph now!
 1. Everything is working! You can change the configuration back to _Production_
 
+![Image: Grafana](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/images/quick_start_guide/grafana_results.png)
+
+_(Image: Grafana)_
+
 **Help! I don't see measurements**
 
 Please check the following:
