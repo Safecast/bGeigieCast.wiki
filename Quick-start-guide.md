@@ -117,14 +117,24 @@ these steps:
     mode (default mobile mode, blue LED)
     1. If in mobile mode, press the button to go to fixed mode (Yellow-ish LED)
 1. The LED will turn green after 5 minutes (or 30 seconds if you changed the frequency)
-1. Check your measurements on WHERE_DO_WE_LINK_HERE_URL
+1. Go to [Safecast Grafana](https://grafana.safecast.cc/d/xDN0RWlmz/dre?var-device=BGEIGIECAST-ID&orgId=1)
+    1. On the top left it should say "DRE". If not, open the dashboard menu and select General -> DRE.
+1. Enter your device ID in the `device` input field. Your bGeigieCast ID is 6 + your bGeigieNano ID
+    1. So bGeigie id 1346 would be 61346 as a fixed sensor!
+1. Select the current date on the top-left or select "last 1 hour". You should see your measurements in a graph now!
 1. Everything is working! You can change the configuration back to _Production_
 
-**Help! The LED turned red!**
+**Help! I don't see measurements**
 
 Please check the following:
 
-* The bGeigieNano has 
+1. bGeigieCast LED is Green:
+    1. Double check the bgeigiecast ID on grafana
+1. bGeigieCast LED is Yellow
+    1. The device is still gathering measurements, make sure the device has a GPS lock!
+1. bGeigieCast LED is RED
+    1. There might be a problem with the WiFi credential
+    1. More troubleshooting coming soon...
 
 # Prepare for long time fixed sensor
 
