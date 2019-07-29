@@ -165,16 +165,15 @@ The following settings can be configured
 
 Update using OTA description
 
-* Download latest firmware from github, located in the repository`firmware/firmware.bin`
-* Go to [bgeigieID.local/update](http://bgeigieID.local/update), where _ID_ is the id 
-  of your bGeigieNano.
-* Upload the firmware.bin
-* Success
+* Download latest firmware from github, located in the repository [here](https://github.com/Safecast/bGeigieCast/tree/development/firmware).
+* Go to [bgeigieID.local/update](http://bgeigieID.local/update), where _ID_ is the id of your bGeigieNano.
+* Upload the firmware.bin, this can take up to 5 minutes
+* The system will reboot after the update
 
 # Join development
 
-Follow the [[development environment|Development-environment]] manual to set up your own development 
-environment. 
+Follow the [[development environment|Development-environment]] manual to 
+set up your own development environment.
 
 # Troubleshooting
 
