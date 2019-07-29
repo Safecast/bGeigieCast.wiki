@@ -67,7 +67,7 @@ Uploading new firmware can also be done using an XBee adapter like the
 one in the image below. This will allow you to connect the bGeigieCast 
 to your pc through USB and upload new firmware with Arduino or PlatformIO
 
-![bGeigieCast module](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/images/wiki/xbee_adapter.jpeg  | width=250)
+<img src="https://raw.githubusercontent.com/Safecast/bGeigieCast/development/images/wiki/xbee_adapter.jpeg" width="350" alt="XBee adapter">
 
 _(Image: XBee USB adapter board)_
 
