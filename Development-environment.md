@@ -88,8 +88,11 @@ Press the upload button in the Arduino IDE
 ### With VSCodium/VSCode
 
 Install VSCOdium
+
 Install VSCode
+
 Add PlatformIO extension
+
 Use Icon to test/upload the firmware or run PIO commands
 
 
