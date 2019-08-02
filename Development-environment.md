@@ -13,7 +13,7 @@ the development branch for further development.
 
 # PlatformIO
 
-PlatformIO is an open source ecosystem for IoT development. Cross-
+PlatformIO is an open-source ecosystem for IoT development. Cross-
 platform IDE and unified debugger. Remote unit testing and firmware 
 updates
 
@@ -26,17 +26,17 @@ through the command line.
 
 For users that are less familiar with the command line or work on a 
 Windows device, PlatformIO build their IDE on top of GitHub's Atom and 
-Microsoft's Visual Studio Code – both free, open source, and MIT 
+Microsoft's Visual Studio Code – both free, open-source, and MIT 
 licensed editors.
 
 Download from the [PlatformIO IDE Download Page](https://platformio.org/platformio-ide)
 
-*note: the PlatformIO IDEs also installs platformio command line tools*
+*note: the PlatformIO IDEs also installs platformio command-line tools*
 
 ### Command line
 
 For those that prefer to work in the command line, you can install 
-PlatformIO with python though the package manager pip.
+PlatformIO with python through the package manager pip.
 
 Open your terminal and execute the following command:
 ```
@@ -55,7 +55,7 @@ TODO
 # Upload firmware
 
 To upload new firmware, you can either use Over-The-Air updates (see user
-manual), or use a XBee adapter board. 
+manual) or use an XBee adapter board. 
 
 ## Using OTA
 
@@ -76,7 +76,7 @@ _(Image: XBee USB adapter board)_
 
 Using the PlatformIO IDE you can run the "upload" command.
 
-Using command line interface:
+Using command-line interface:
 ```
 pio run --target upload --environment bGeigieCast
 ```
@@ -84,3 +84,12 @@ pio run --target upload --environment bGeigieCast
 ### With Arduino
 
 Press the upload button in the Arduino IDE
+
+### With VSCodium/VSCode
+
+Install VSCOdium
+Install VSCode
+Add PlatformIO extension
+Use Icon to test/upload the firmware or run PIO commands
+
+
