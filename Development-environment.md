@@ -85,7 +85,7 @@ pio run --target upload --environment bGeigieCast
 
 Press the upload button in the Arduino IDE
 
-#VSCodium/VSCode
+# VSCodium/VSCode
 
 Install VSCOdium
 
