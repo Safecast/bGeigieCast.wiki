@@ -87,9 +87,9 @@ Press the upload button in the Arduino IDE
 
 # VSCodium/VSCode
 
-Install VSCOdium
+Install VSCOdium [Download](https://github.com/VSCodium/vscodium/releases)
 
-Install VSCode
+Install VSCode[Download](https://code.visualstudio.com/download)
 
 Add PlatformIO extension
 
