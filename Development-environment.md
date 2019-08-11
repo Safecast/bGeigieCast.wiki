@@ -91,8 +91,8 @@ Install VSCodium [Download](https://github.com/VSCodium/vscodium/releases) or in
 
 Add PlatformIO extension [URL](https://platformio.org/install/ide?install=vscode)
 
-1. Add a new project to the VSCode or VSCodium
-2. Get the code from Git and add the folder to the workspace by right-click into the explorer sidebar
+1. Add a new project to the VSCode or VSCodium.
+2. Get the code from Git and add the folder to the workspace by right-click into the explorer sidebar.
 3. Save the workspace.
 
 Use Icons of PlatFormIO or the PlatFormIO CLI commands to test/upload the firmware.
