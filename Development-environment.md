@@ -87,12 +87,14 @@ Press the upload button in the Arduino IDE
 
 # VSCodium/VSCode
 
-Install VSCOdium [Download](https://github.com/VSCodium/vscodium/releases)
-
-Install VSCode [Download](https://code.visualstudio.com/download)
+Install VSCodium [Download](https://github.com/VSCodium/vscodium/releases) or install VSCode [Download](https://code.visualstudio.com/download)
 
 Add PlatformIO extension [URL](https://platformio.org/install/ide?install=vscode)
 
-Use Icons of PlatFormIO to test/upload the firmware or run PIO commands
+1. Add a new project to the VSCode or VSCodium
+2. Get the code from Git and add the folder to the workspace by right-click into the explorer sidebar
+3. Save the workspace.
+
+Use Icons of PlatFormIO or the PlatFormIO CLI commands to test/upload the firmware.
 
 
