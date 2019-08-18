@@ -179,3 +179,5 @@ Overview of all events in the reporter state machine and how they are triggered:
 Some overall view of the data flow. 
 
 ![Data process](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/designs/software/process-data.png)
+
+

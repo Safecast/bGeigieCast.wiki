@@ -38,6 +38,8 @@ Download from the [PlatformIO IDE Download Page](https://platformio.org/platform
 For those that prefer to work in the command line, you can install 
 PlatformIO with python through the package manager pip.
 
+* Requires python and pip installed
+
 Open your terminal and execute the following command:
 ```
 pip install platformio
@@ -50,16 +52,43 @@ even with the IDE you can use the commandline to execute any command
 
 # Arduino IDE
 
-TODO
+For development it is also possible to use the Arduino IDE. The code base is structured that it
+works with both Arduino IDE and PlatoformIO. 
+
+Install the Arduino IDE (If you already have it, you can skip this step)
+
+1. Download the latest version of the Arduino IDE from [their website](https://www.arduino.cc/en/main/software#download).
+1. Follow the install instructions from the download
+    1. Windows: Run the installer
+    1. Linux: Unzip the archive and run `sudo ./install.sh` from the directory
+
+Add the ESP32 boards to the Board Manager
+
+1. Open the Arduino IDE and go to "File > Preferences"
+1. In the input field `Additional Board Manager URLs:` enter the following URL and press OK
+    1. `https://dl.espressif.com/dl/package_esp32_index.json`
+1. Go to "Tool > Boards > Boards Manager" 
+1. In the search input, type "esp32" and `ESP32 by Espressif Systems` should show up. Press install
+
+After installing, `ESP32 Dev Module` should show up in the Boards menu. Select that one for
+bGeigieCast development.
+
+To compile the firmware, go to "Tools > Partition table" and select `Minimal SPIFFS` 
+
+To open the project in Arduino IDE, select "File > Open" and open the bgeigiecast.ino from 
+the pulled repo. 
 
 # Upload firmware
 
-To upload new firmware, you can either use Over-The-Air updates (see user
-manual) or use an XBee adapter board. 
+To upload new firmware, you can either use Over-The-Air updates (see user manual) or use an 
+XBee adapter board. 
 
 ## Using OTA
 
-See [[user manual|home#update-firmware]].
+To upload the firmware Over The Air, the hardware requires an existing version of the 
+bGeigieCast to access the upload and update page.
+
+To upload new firmware, see the [[user manual (update firmware)|User-manual#update-firmware]].
 
 ## Using XBee adapter board
 

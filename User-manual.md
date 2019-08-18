@@ -14,22 +14,26 @@
 
 # General information
 
-The bGeigieCast module was created to solve an issue with the existing bGeigieNano: 
-The bGeigieNano can only be used as a mobile sensor. With the bGeigieCast module, the
-bGeigieNano can configures as a fixed sensor and send measurements directly to the API,
+The bGeigieCast module was created to solve a limitation of the existing bGeigieNano kit: 
+That it can only be used as a mobile sensor. With the addition of the bGeigieCast module, the 
+bGeigieNano kit can configures as a fixed sensor and send measurements directly to the API, 
 without the need to manually upload log files.
+
+This module will be interesting to those that have a bGeigieNano kit at home, but rarely take 
+it out on a drive or other measurements. This module is designed and developed for those that 
+want to get the most out of their bGeigieNano kits!
 
 # Hardware
 
-The bGeigieCast is a XBee module, which should be placed on top of the FIO (it replaces
-the BLEBee). The module consists of an ESP32 micro controller, a power switch, a mode 
-button, and an RGB LED.
+The bGeigieCast is a XBee module, which should be placed on top of the bGeigieNano main unit, the 
+Arduino FIO (it replaces the BLEBee module). The module consists of an ESP32 micro controller, a 
+power switch, a mode button, and an RGB LED.
 
 Additional hardware for a complete fixed mode sensor are:
 
-* Wireless charging dock
-* Wireless receiver, connected to the bGeigieNano
-* Wireless transmitter
+* Wireless charging dock, which can be 3D-printed
+* QI Wireless receiver, connected to the bGeigieNano
+* QI Wireless transmitter
 
 For more information about the wireless charging parts, check out SOME_OTHER_DOCUMENT
 

@@ -31,7 +31,7 @@ List of criteria and reasoning
 * `Waterproof` - Is waterproof (according to the retailer)
 * `Uses dock` - Uses the safecast 3D printed dock
 * `Fits dock` - Fits in the current dock design
-* `Universial QI` - Supports the universal QI standard
+* `QI standard` - Supports the universal QI standard
 * `Compatible` - Charges bGeigie enough to run fixed mode indefinitely
 * `Notable +` - Upsides for using this transmitter
 * `Notable -` - Downsides for using this transmitter
@@ -61,13 +61,13 @@ as part of the set, and is not QI compatible.
 
 | **Transmitter**   | **Anker** | **EnergyPad** | **PowerPort Qi** | **Inductive charging set** | **Universal QI** |
 | :--           | :--       | :--       | :--       | :--       | :--       |
-| Price*        | ￥2999     | ￥1600    | ￥1577    | $9.95     | $26.95    |
+| Price*        | ￥2999    | ￥1600     | ￥1577    | $9.95     | $26.95    |
 | Wattage       | 10W       | 10W       | 7.5W/10W  | 10W       | 5W        |
 | Voltage       | 5V        | 5V        | 5V        | 5V        | 5V        |
-| Waterproof    | No        | No        | Yes       | No        | No        |
+| Waterproof    | No        | Yes       | Yes       | No        | No        |
 | Uses dock     | No        | Yes       | Yes       | Yes       | Yes       |
-| Fits dock     | -         | No        | Yes       | Yes       | Yes       |
-| Universial Qi | Yes       | Yes       | Yes       | No        | Yes       |
+| Fits dock     | -         | yes       | No        | Yes       | Yes       |
+| QI Standard   | Yes       | Yes       | Yes       | No        | Yes       |
 | Compatible    | Yes       | Yes       | Yes       | Yes       | Yes       |
 
 ## Conclusion
