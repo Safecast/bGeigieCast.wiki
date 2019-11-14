@@ -131,9 +131,9 @@ once. The bGeigieCast will now enter its "active" mode, displaying either a blue
 mode) or a greed-red (yellow) LED: the initial phase in fixed mode. For more details on the different
 modes, check out the [[User manual - using the module|User-manual#using-the-module]] 
 
-# Testing the module (_Optional_)
+# Testing the module
 
-
+This step is _optional_, but recommended for first time users.
 
 ## Set up the device for testing fixed mode
 
