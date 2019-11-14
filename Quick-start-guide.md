@@ -131,9 +131,9 @@ once. The bGeigieCast will now enter its "active" mode, displaying either a blue
 mode) or a greed-red (yellow) LED: the initial phase in fixed mode. For more details on the different
 modes, check out the [[User manual - using the module|User-manual#using-the-module]] 
 
-# Testing the module
+# Testing the module (_Optional_)
 
-_Optional_
+
 
 ## Set up the device for testing fixed mode
 
@@ -155,14 +155,14 @@ Please check the following:
 
 * bGeigieCast LED is Green:
     * All good! You can now checkout Grafana for your measurements! (see below)
-* bGeigieCast LED is Yellow-ish, the device is still gathering valid data
+* bGeigieCast LED is Yellow-ish, the device is still gathering valid data:
     * Make sure the device has a GPS lock
     * Make sure the sensor data looks valid (on the bGeigieNano display)
-* bGeigieCast LED is RED
+* bGeigieCast LED is Red:
     * Make sure you have configured a valid API key
     * Make sure you have configured your WiFi credentials correctly
     * Make sure your WiFi has connection to the internet
-    * If all should be good, the Safecast server might be down... 
+    * If all should be good, then maybe the Safecast server might be down... 
 
 ## Grafana graphs
 
@@ -170,7 +170,7 @@ Please check the following:
 1. On the top left it should say "DRE". If not, open the dashboard menu and select General -> DRE.
 1. Enter your device ID in the `device` input field. Your bGeigieCast ID is 6 + your bGeigieNano ID
     1. So bGeigie id 1346 would be 61346 as a fixed sensor!
-1. On the top-left, select "last 30 minutes". You should see your measurements in a graph now!
+1. On the top-right, select "last 30 minutes". You should see your measurements in a graph now!
 1. Everything is working! You can change the configuration back to _Production_
 
 ![Image: Grafana](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/images/quick_start_guide/grafana_results.png)
