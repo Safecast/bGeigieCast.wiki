@@ -1,0 +1,52 @@
+# Wireless charging manual 
+
+This manual will guide you through the steps to add wireless charging to your bGeigieNano 
+device. This charging module was initially designed to be used with the bGeigieCast, so
+the device can be charged while staying waterproof, but with wireless charging you can 
+also easily charge your bGeigieNano without the need to take out your old cables!
+
+## Prerequisites
+
+* A fully assembled bGeigieNano 
+* Universal Qi Wireless Receiver Module
+    * For this manual we used one from [Adafruit](https://www.adafruit.com/product/1901)
+* Soldering station, to connect the receiver to the bGeigieNano
+* Some tape (doubled-sided or other) to fix the receiver in place
+
+For the charging part, Safecast designed a charging dock for the bGeigieNano in 
+combination with a specific wireless charger. The dock is recommended, but not required.
+
+* For the dock: 
+    * [EnergyPad Fast Qi](https://www.amazon.com/dp/B07RD4PS9F/)
+        * Other retailers: [FastTech](https://www.fasttech.com/product/7483900-energypad-qi-wireless-charging-pad-charger), [Wallmart](https://www.walmart.com/ip/699767139), [ebay](https://www.ebay.com/itm/113917411248)
+    * 20 cm of 6mm diameter bar
+    * 3D printer 
+* Other Qi charging options if you don't need the dock:
+    * A standing charger like [Anker (Amazon)](https://www.amazon.co.jp/dp/B07DJC28GS/?language=en_US)
+    * Any other Qi charger, preferably with 10W output
+
+
+# Attaching the receiver
+
+Todo: describe wireless receiver assembly process
+
+#### Step 1: ...
+
+...
+
+# Wireless charging dock
+
+...
+
+## 3D-Print the dock
+
+Todo: Add 3d file to git and describe how to print
+
+## Assemble the dock
+
+...
+(Clean printed parts, glue bars, tape EnergyPad)
+
+# Final product
+
+(Image of assembled wireless charging)

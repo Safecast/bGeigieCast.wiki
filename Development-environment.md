@@ -1,4 +1,4 @@
-# BgeigieCast development
+# bGeigieCast development
 
 Instructions how to set up your development environment to develop and 
 compile the firmware to your bGeigieCast! 
@@ -98,7 +98,7 @@ to your pc through USB and upload new firmware with Arduino or PlatformIO
 
 <img src="https://raw.githubusercontent.com/Safecast/bGeigieCast/development/images/wiki/xbee_adapter.jpeg" width="350" alt="XBee adapter">
 
-_(Image: XBee USB adapter board)_
+_(Image: XBee FTDI adapter board)_
 
 
 ### With PlatformIO

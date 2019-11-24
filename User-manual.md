@@ -35,7 +35,7 @@ Additional hardware for a complete fixed mode sensor are:
 * QI Wireless receiver, connected to the bGeigieNano
 * QI Wireless transmitter
 
-For more information about the wireless charging parts, check out SOME_OTHER_DOCUMENT
+For more information about the wireless charging parts, check out the [[Wireless charging manual|Wireless-charging-manual]]
 
 # Modes
 
