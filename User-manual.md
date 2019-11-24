@@ -25,15 +25,15 @@ want to get the most out of their bGeigieNano kits!
 
 # Hardware
 
-The bGeigieCast is a XBee module, which should be placed on top of the bGeigieNano main unit, the 
-Arduino FIO (it replaces the BLEBee module). The module consists of an ESP32 micro controller, a 
-power switch, a mode button, and an RGB LED.
+The bGeigieCast is a XBee module which can be placed on top of the bGeigieNano main unit: the 
+Arduino FIO. The module consists of an ESP32 micro controller, a power switch, a mode button, and 
+an RGB status LED.
 
 Additional hardware for a complete fixed mode sensor are:
 
 * Wireless charging dock, which can be 3D-printed
-* QI Wireless receiver, connected to the bGeigieNano
 * QI Wireless transmitter
+* QI Wireless receiver, connected to the bGeigieNano
 
 For more information about the wireless charging parts, check out the [[Wireless charging manual|Wireless-charging-manual]]
 
