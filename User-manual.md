@@ -25,9 +25,8 @@ want to get the most out of their bGeigieNano kits!
 
 # Hardware
 
-The bGeigieCast is a XBee module which can be placed on top of the bGeigieNano main unit: the 
-Arduino FIO. The module consists of an ESP32 micro controller, a power switch, a mode button, and 
-an RGB status LED.
+The bGeigieCast is a XBee module which can be placed on top of the bGeigieNano main unit. The module 
+consists of an ESP32 micro controller, a power switch, a mode button, and an RGB status LED.
 
 Additional hardware for a complete fixed mode sensor are:
 
@@ -38,28 +37,24 @@ Additional hardware for a complete fixed mode sensor are:
 For more information about the wireless charging parts, check out the [[Wireless charging manual|Wireless-charging-manual]]
 
 # Modes
-
 The bGeigieCast module knows 3 modes, one for configuring the module and two others 
 for handling the measurements in different ways.
 
 ## Configuration mode
-
-Allows the user to connect to the module and configure different settings
-
+While in the configuration mode, the module will set up an access point, which allows you to 
+connect to it directly. After connection, you can configure the connectivity and usage settings.
 
 ## Mobile mode
-
-The module will publish measurements over bluetooth. Apps like Safecast Drive can be 
-used to connect to the bGeigieCast
-
+While in the mobile mode, the module will publish measurements over bluetooth. Apps like 
+Safecast Drive can be used to connect to the bGeigieCast. This functionality is similar to the 
+BLEBee extension.
 
 ## Fixed mode
-The module will publish measurements every 5 minutes directly to the API. 
-Configurations for this can be set while in configuration mode.
+While in the fixed mode, the module will read all measurements from the bGeigieNano device. Every 5
+minutes the averages will be send directly to the API, using your API key. 
 
 
 # Using the module
-
 Interaction with the module is quite simple, as there is only a single button. In the 
 following diagram, the different modes and LED representations are described. 
 
@@ -69,33 +64,33 @@ stops blinking, it is initialized and ready to use.
 ![bGeigieCast modes](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/images/module/mode-flow.png)
 
 ## RGB LED meaning
-
 Colors that indicate the current mode of the module. In the configurations there is an
 option to change between default and colorblind colors.
 
 | Default       | Colorblind    | Description |
 | :--           | :--           | :-- |
 | White (BLink) | White (BLink) | Module is starting up, takes up to 10 seconds |
-| White         | White         | Module has been initialized, this state lasts 3 seconds |
+| White         | White         | Module has been initialized, this state lasts around 4 seconds |
 | Purple        | Purple        | Module is in configuration mode |
-| Blue          | Blue          | Module is in mobile mode |
-| Yellow        | Yellow        | Module is in fixed mode, waiting for the first measurement to send. This takes about 5 minutes|
-| Green         | Green         | The latest measurement has been successfully uploaded to the API |
-| Red           | Red           | Something was wrong with the latest measurement or the WiFi connection |
+| Blue (BLink)  | Blue          | Module is in mobile mode, but no bluetooth clients are connected |
+| Blue          | Blue          | Module is in mobile mode with connected bluetooth clients |
+| Green (BLink) | Green (BLink) | Module is in fixed mode, connecting to the wifi |
+| Green         | Green         | Module is in fixed mode, connected to the wifi and gathering measurements |
+| Red (BLink)   | Red (BLink)   | Module is in fixed mode, but no valid GPS location found or Geiger sensor is defect |
+| Yellow (BLink)| Yellow (BLink)| Module is in fixed mode, but the Safecast API is not available |
 
 ## Pressing the mode button
 
-One button to control the modes:
+One button to control all the modes:
 
 | Current mode | What happens when I press the button? |
 | :--           | :--                   |
-| Initializing  | Nothing will happen   |
+| Initializing  | Module will go to configuration mode after its initialized |
 | Initialized   | Module will go to configuration mode |
-| Configuration | Module will leave configuration mode and go to fixed / mobile mode* |
+| Configuration | Module will leave configuration mode and go to fixed / mobile mode. The module will save the mode it was in before restart, default is mobile mode. |
 | Mobile        | Module will go to fixed mode |
 | Fixed         | Module will go to mobile mode |
 
-\*The module will save the mode it was in before restart, default is mobile mode.
 
 ### Hard reset 
 
