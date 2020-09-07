@@ -35,7 +35,7 @@ The following steps will guide you through the configuration process
 
 ---
 
-**Step 1: Turn on the bGeigieNano and enter configuration mode**
+**Step 1 of 4: Turn on the bGeigieNano and enter configuration mode**
 
 Now with the module on the bGeigieNano, switch on the bGeigieNano. This will also start up the 
 bGeigieCast (if not, use the switch to turn it on!). The LED will blink as red-blue-green multi-color 
@@ -45,7 +45,6 @@ While the LED is blinking, press the button to enter configuration mode. This mi
 the bGeigieCast is still initializing (can take up to 10 seconds if the bGeigieNano itself was just turned
 on. Once initialized, the LED should change to a solid purple (red-blue) color.
 
-Go to step 2
 
 ![Image: Config mode LED](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/images/quick_start_guide/module_config_mode_led.png)
 
@@ -53,7 +52,7 @@ _(Image: bGeigieCast purple LED, now in configuration mode)_
 
 ---
 
-**Step 2: Connect to the module**
+**Step 2 of 4: Connect to the module**
 
 When the bGeigieCast is in configuration mode, you can connect to it over wifi and change configurations.
 
@@ -61,10 +60,9 @@ Open your mobile phone or laptop and go to the list of available WiFi networks. 
 network will show up with the name `bgeigie1234` (where `1234` is your unique bGeigie ID).
 Connect to this network, the default password is `safecast`.
 
-_Note: by connecting to this endpoint, internet connection will no longer be available on your 
+_Note: by connecting to the  bGeigieCast WiFi access point, internet connection will no longer be available on your 
 phone / laptop while connected to the bGeigieCast._
 
-Go to step 3
 
 ![Image: Available WiFi networks](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/images/quick_start_guide/available_wifi_networks.png)
 
@@ -72,7 +70,7 @@ _(Image: List of available WiFi networks, the bGeigieCast network marked with re
 
 ---
 
-**Step 3: Configure the module for fixed mode**
+**Step 3 of 4: Configure the module for fixed mode**
 
 Open your browser and connect directly to [192\.168\.5\.1](http://192.168.5.1). This page will 
 show a landing page. From here, go to _Configure_ -> _Connection settings_.  Then fill in the 
@@ -85,8 +83,9 @@ following settings required for fixed mode:
 * API Key
     * API key for the Safecast API 
 * Safecast server
-    * Use development if you want to test the connection first, or if you're in an area which generates
-    unreliable measurements.
+    * Select Production (Use development if you want to test the connection first, or if you're in an area which generates
+    unreliable measurements)
+* 
 
 **_(optional)_**
 For more information about the settings and their description, see the 
@@ -115,7 +114,7 @@ of the LED meaning
     * Blue LED: one or more bluetooth clients connected 
 * Fixed mode allows you to keep the bGeigieNano connected to the api, uploading measurements every 5 minutes
     * Green blinking LED:  connecting to wifi
-    * Green LED: connected and uploading data every 5 minutes
+    * Green LED: connected and uploading data every 5 minutes (or 30 seconds in Developers mode)
     * Red blinking LED: invalid measurements, check if GPS signal and sensor readings are correct
     * Yellow LED: Safecast API (endpoint) cannot be reached (No internet connection / API down)
 
