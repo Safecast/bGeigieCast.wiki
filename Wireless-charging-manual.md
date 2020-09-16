@@ -39,7 +39,7 @@ Todo: describe wireless receiver assembly process
 ## 3D-Print the dock
 ![Dock](https://github.com/Safecast/bGeigieCast/blob/development/images/wiki/wireless%20charger%20dock.jpg)
 
-The wireless QI charger can be downloaded as STL file at [Thingiverse](https://https://www.thingiverse.com/thing:4551126/files)
+The wireless QI charger can be downloaded as STL file at [Thingiverse](https://www.thingiverse.com/thing:4551126/files)
 
 ## Assemble the dock
 
