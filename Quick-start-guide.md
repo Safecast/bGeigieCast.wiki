@@ -160,9 +160,6 @@ Please check the following:
 1. On the top-right, select "last 30 minutes". You should see your measurements in a graph now!
 1. Everything is working! You can change the configuration back to _Production_
 
-![Image: Grafana](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/images/quick_start_guide/grafana_results.png)
-
-_(Image: Grafana)_
 
 
 # Prepare for long time fixed sensor
