@@ -153,8 +153,8 @@ Please check the following:
 
 ## Grafana graphs
 
-1. Go to [Safecast Grafana](http://grafana.safecast.cc/d/xDN0RWlmz/radiation-use-to-be-dre?orgId=1&from=now-30m&to=now&var-device=61234)
-1. On the top left, it should say "Radiation" (used to be DRE). If not, open the dashboard menu and select _General_ -> _Radiation_ (used to be DRE).
+1. Go to [Safecast Grafana](https://grafana.safecast.cc/d/Vpu7mUz7k/safecast-device-details-bgeigiecasts?orgId=1&from=now-30m&to=now&var-device=61234)
+1. On the top left, it should say "Safecast Device Details BGeigieCasts".
 1. Enter your device ID in the `device` input field. 
     1. Your bGeigieCast ID is 6 + your bGeigieNano ID, So bGeigie id `1234` would be `61234` as a fixed sensor!
 1. On the top-right, select "last 30 minutes". You should see your measurements in a graph now!
