@@ -33,7 +33,7 @@ The following steps will guide you through the configuration process
 
 ---
 
-**Step 1 of 4: Turn on the bGeigieNano and enter configuration mode**
+**Step 1 of 4: Turn on the bGeigieNano and enter configuration mode by PRESSING THE BUTTON ONCE after boot up.**
 
 Now with the module on the bGeigieNano, switch on the bGeigieNano. This will also start up the 
 bGeigieCast (if not, use the switch to turn it on!). The LED will blink as red-blue-green multi-colour 
