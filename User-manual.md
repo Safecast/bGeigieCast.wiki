@@ -9,9 +9,12 @@
 * [Troubleshooting](#troubleshooting)
 
 #
+bGeigieCast M5Stamp module
 
 ![bGeigieCast M5Stamp module](https://github.com/Safecast/bGeigieCast/blob/development/images/wiki/S4900033.jpg)
-![bGeigieCast module](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/images/module/module.png)
+bGeigieCast ESP32 module
+
+![bGeigieCast ESP32 module](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/images/module/module.png)
 
 
 # General information
