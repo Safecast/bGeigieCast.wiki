@@ -10,7 +10,9 @@
 
 #
 
+![bGeigieCast M5Stamp module](https://github.com/Safecast/bGeigieCast/blob/development/images/wiki/S4900033.jpg)
 ![bGeigieCast module](https://raw.githubusercontent.com/Safecast/bGeigieCast/development/images/module/module.png)
+
 
 # General information
 
