@@ -135,7 +135,7 @@ This would be the first time setup (after hard reset) or when outside of the net
 1. Connect to new WiFi network.
     1. The ssid is `bgeigieID`, where _ID_ is the id of your bGeigieNano.
     1. The (default) password is `safecast`.
-1. Open browser and navigate to [192\.168.1.5](http://192.168.1.5).
+1. Open browser and navigate to [192\.168.5.1](http://192.168.5.1).
 
 ### Access module with WiFi
 
@@ -180,6 +180,8 @@ Follow the [[development environment|Development-environment]] manual to
 set up your own development environment.
 
 # Troubleshooting
+
+Make sure that your browser is using the plain old HTTP (no 'S') protocol to connect to the bGeigieCast for configuration. Modern browsers tend to assume HTTPS.
 
 --
 
