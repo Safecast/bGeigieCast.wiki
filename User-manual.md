@@ -159,7 +159,7 @@ The following settings can be configured
 | WiFi password             | _text input_          | `yourwifipassword`    | The password for your the WiFi network, leave empty for no password|
 | Safecast API key          | _text input_          |  | You need an API key to upload directly to the API. Get your API key from [api.safecast.org](api.safecast.org)
 | Safecast server           | * `development`<br> * `production` | `development` | Which api to upload to, development can be used to test |
-| Upload frequency          | * `5 minutes`<br> * `30 seconds` | `5 minutes` | How often to upload the measurements to the API. 30 seconds only works in development mode |
+| Upload frequency          | * `5 minutes`<br> * `1 minute`<br> * `30 seconds` | `5 minutes` | How often to upload the measurements to the API. 30 seconds only works in development mode |
 | **Location settings**     | | | |
 | Fixed mode gps usage      | * `Use GPS`<br> * `Use home location` | `Use GPS` | Using home location makes sure you always upload using the same location. Also, if the device is out of range, it will not upload the measurement |
 | Home latitude             | `-90.0`-`90.0`        | `0.0` | Latitude for home location |
