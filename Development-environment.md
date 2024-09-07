@@ -80,7 +80,7 @@ the pulled repo.
 
 # Upload firmware
 
-Easiest is to use M5burner program. See [link](https://bgeigiezen.safecast.jp/m5burner-information/) and use "cast" instead of "zen" to get the right firmware.
+Easiest is to use M5burner program. See [link](https://bgeigiezen.safecast.jp/m5burner-information/) and use "cast" instead of "zen"  and use "M5stamp S3" instead of "Core" to get the right firmware.
 
 To upload new firmware, you can either use Over-The-Air updates (see user manual) or use an 
 XBee adapter board. 
